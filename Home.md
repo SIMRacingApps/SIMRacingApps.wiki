@@ -1,6 +1,6 @@
 Welcome to the SIMRacingApps wiki!
 
-![SIMRacingApps Logo](/SIMRacingApps.github.io/SRA-Logo-128x128.png)
+[[https://github.com/SIMRacingApps/SIMRacingApps.github.io/blob/master/SRA-Logo-128x128.png]]
 
 SIMRacingApps is a collection of Apps and Widgets that display various information about the SIM you are playing. The main web site can be found at [SIMRacingApps.com](http://SIMRacingApps.com).
 
