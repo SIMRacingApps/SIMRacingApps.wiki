@@ -1,6 +1,12 @@
-This is a collection of notes of running SIMRacingApps on various devices. This information is not to be considered and endorsement for any particular vendor, but the actual experience my me and others. Prices were at the time of testing and have probably changed.
+Thought I would start a list of low end tablets that have been tested to have a very low lag when running the high FPS Apps and Widgets.To compare, I looked at the Analog Gauges (specifically the Tach, shift lights, speed limit colors) side by side with the SIM. My goal is to recommend those that are responsive enough to react to when you can't see the SIM's gauges.
 
-How good the WiFi modules are on these devices and the signal strength of your own router, plays a big part on the ability of these devices to respond without significant lag. Your actual experience will vary.
+This information is not to be considered an endorsement for any particular vendor, but the actual experience by me and others while using these devices. Prices were at the time of testing and have probably changed.
+
+Note, some of these have very limited storage, so the thought process is you would dedicate them to SIMRacingApps. Your experience could differ, so please experiment and send me you feedback. 
+
+## USB to Ethernet adapter
+
+How good the WiFi modules are on these devices and the signal strength of your own router, plays a big part on the ability of these devices to respond without significant lag. I also tested using a USB to Ethernet adapter instead of WiFi and got rid of almost all the lag on the slower devices. WiFi is the biggest culprit of lag. Not all devices supports an adapter, so check for compatibility first. The adapter I tested can be found here, http://plugable.com/products/usb2-otge100. The adapter uses the same port that charges the device. So, having a fully charged battery before each race is critical. 
 
 ## Short-Circuit VM70 
 
