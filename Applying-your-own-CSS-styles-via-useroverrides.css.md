@@ -1,0 +1,13 @@
+To be able to add your own CSS statements to customize SRA just for you, every App includes the "useroverrides.css" file when it renders the page. This file should be created in your "Documents/SIMRacingApps" folder. All Apps and Widgets are assigned unique class names to all of their elements. This makes it easy to address a specific widget living in another App or Widget. 
+
+The best way to discover these class names and what elements they control is through your browsers debugger. Most browsers active the debugger by pressing F12 (some use Ctrl-Shift-I). Most debuggers will let you change the CSS values and see the results in real-time, but you cannot save them. Once you like what you see, put the same values in the useroverrides.css file manually.
+
+Here is an example of how to address the LapTiming widget only when it is running from the WidgetLoader App. The background color is set to black with a 30% opacity. The corners are rounded using percentages so they scale to any size. 
+```
+.SIMRacingApps-App-WidgetLoader
+.SIMRacingApps-Widget-LapTiming {
+    background-color: rgba(0,0,0,.3);
+    border-radius: 3% / 4%;
+}
+```
+There is lots of information on CSS on the web. I cannot even pretend to address what you can do with it here. For more information on background colors, see [http://www.w3schools.com/cssref/css_colors_legal.asp], and for border radius, see [http://www.w3schools.com/cssref/css3_pr_border-radius.asp].
