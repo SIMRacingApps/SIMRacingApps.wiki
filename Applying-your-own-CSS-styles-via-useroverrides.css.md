@@ -10,4 +10,4 @@ Here is an example of how to address the LapTiming widget only when it is runnin
     border-radius: 3% / 4%;
 }
 ```
-There is a lot of information on CSS on the web. I cannot even pretend to address what you can do with it here. For more information on background colors, see [http://www.w3schools.com/cssref/css_colors_legal.asp], and for border radius, see [http://www.w3schools.com/cssref/css3_pr_border-radius.asp].
+There is a lot of information on CSS on the web. I cannot even pretend to address what you can do with it here. For more information on background colors, see http://www.w3schools.com/cssref/css_colors_legal.asp, and for border radius, see http://www.w3schools.com/cssref/css3_pr_border-radius.asp.
