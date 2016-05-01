@@ -2,7 +2,7 @@ To be able to add your own CSS statements to customize SRA just for you, every A
 
 The best way to discover these class names and what elements they control is through your browsers debugger. Most browsers active the debugger by pressing F12 (some use Ctrl-Shift-I). Most debuggers will let you change the CSS values and see the results in real-time, but you cannot save them. Once you like what you see, put the same values in the useroverrides.css file manually.
 
-Here is an example of how to address the LapTiming widget only when it is running from the WidgetLoader App. The background color is set to black with a 30% opacity. The corners are rounded using percentages so they scale to any size. 
+Here is an example of how to address the LapTiming widget only when it is running from the WidgetLoader App. The background color is set to black with a 30% opacity. The corners are rounded using percentages so they scale to any size. **(NOTE: In Overwolf and Electron, you have to click the "Transparent" option to enable the ability to use opacity in the CSS background-color. Standard browsers do not have this as an option)**
 ```
 .SIMRacingApps-App-WidgetLoader
 .SIMRacingApps-Widget-LapTiming {
