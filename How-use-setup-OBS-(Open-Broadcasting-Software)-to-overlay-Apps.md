@@ -1,4 +1,4 @@
-When using OBS, any App overlaid on top of your SIM will show up on your stream. But, you can also add any App or Widget to your stream only. All you have to do is add the builtin source (CLR Browser). If your a broadcaster, you may even have multiple scenes that use different Apps.
+When using [OBS](https://obsproject.com), any App overlaid on top of your SIM will show up on your stream. But, you can also add any App or Widget to your stream only. All you have to do is add the builtin source (CLR Browser). If your a broadcaster, you may even have multiple scenes that use different Apps.
 
 NOTE: These instructions are for the "Classic" version, but equally apply to the "Studio Version with Browser Source".
 
