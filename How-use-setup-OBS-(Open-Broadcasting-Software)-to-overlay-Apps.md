@@ -1,0 +1,23 @@
+When using OBS, any App overlaid on top of your SIM will show up on your stream. But, you can also add any App or Widget to your stream only. All you have to do is add the builtin source (CLR Browser). If your a broadcaster, you may even have multiple scenes that use different Apps.
+
+In the OBS Software, select the scene in the "Scenes" section, then in the "Sources" section, right click and select "Add -> CLR Browser".
+
+You will need the direct URL to the App so you can bypass the main menu. To get the URL to each App, make sure the SRA server is running and connect to the SRA main menu from a regular browser. Launch the App you want, and copy the URL from the address bar and paste it into the CLR Browser's Properties in OBS. Here is an example:
+```
+http://localhost/SIMRacingApps/apps/WidgetLoader?widget=TrackMap&MAPLAYER=none&SHOWMAP=false
+```
+Depending on the App, there are parameters that you can add to customize it. One parameter that all Apps support is "BACKGROUNDCOLOR". You can make the background color any color you want, even "transparent" by adding the parameter to the URL. Here is an example to make it transparent. Note: any CSS color statement is accepted here, including rgb and rgba. Using the #ffffff format is tricky because the # is special an must be escaped as %23ffffff.
+```
+http://localhost/SIMRacingApps/apps/WidgetLoader?widget=TrackMap&MAPLAYER=none&SHOWMAP=false&BACKGROUNDCOLOR=transparent
+```
+**BUG IN OBS**: _If you edit the properties of the CLR Browser after you added the URL and saved it, it does not show the entire URL after the question mark(?). It is still there, but you cannot see it. That makes it hard to tweak it after you have saved it. My only recommendation is to save the URLs in a document, make the changes and paste it back in._
+
+You can also tweak the presentation of the App by adding CSS statements to the CSS tab in the CLR Browser's Properties. Here is an example of how to change the color of the track on the TrackMap Widget.Note the use of !important to get it to override the built in value.
+```
+.SIMRacingApps-Widget-TrackMap-trackpathline-nobackground {
+    stroke:           rgba(0,0,0,1) !important;
+}
+```
+If !important doesn't work, you can also try adding CSS statments to your "Documents/SIMRacginApps/useroverrides.css" file. But, this file will also affect the App running outside of OBS. If that is what you want, then this file is the better place to make the CSS changes.
+
+To discover the classes each App uses, I recommend launching the App with your browser, tweak the CSS from your browser's debugger and putting the changes in the useroverrides.css file. Then, only if you want it to apply to the streamed version , copy the CSS statements to the CSS tab in OBS.
