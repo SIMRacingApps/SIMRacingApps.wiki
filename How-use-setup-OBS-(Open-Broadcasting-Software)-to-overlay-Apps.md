@@ -1,6 +1,8 @@
 When using OBS, any App overlaid on top of your SIM will show up on your stream. But, you can also add any App or Widget to your stream only. All you have to do is add the builtin source (CLR Browser). If your a broadcaster, you may even have multiple scenes that use different Apps.
 
-In the OBS Software, select the scene in the "Scenes" section, then in the "Sources" section, right click and select "Add -> CLR Browser".
+NOTE: These instructions are for the "Classic" version, but equally apply to the "Studio Version with Browser Source".
+
+In the OBS Software, select the scene in the "Scenes" section, then in the "Sources" section, right click and select "Add -> CLR Browser" (BrowserSource).
 
 You will need the direct URL to the App so you can bypass the main menu. To get the URL to each App, make sure the SRA server is running and connect to the SRA main menu from a regular browser. Launch the App you want, and copy the URL from the address bar and paste it into the CLR Browser's Properties in OBS. Here is an example:
 ```
@@ -10,9 +12,9 @@ Depending on the App, there are parameters that you can add to customize it. One
 ```
 http://localhost/SIMRacingApps/apps/WidgetLoader?widget=TrackMap&MAPLAYER=none&SHOWMAP=false&BACKGROUNDCOLOR=transparent
 ```
-**BUG IN OBS**: _If you edit the properties of the CLR Browser after you added the URL and saved it, it does not show the entire URL after the question mark(?). It is still there, but you cannot see it. That makes it hard to tweak it after you have saved it. My only recommendation is to save the URLs in a document, make the changes and paste it back in._
+**BUG IN OBS Classic Only**: _If you edit the properties of the CLR Browser after you added the URL and saved it, it does not show the entire URL after the question mark(?). It is still there, but you cannot see it. That makes it hard to tweak it after you have saved it. My only recommendation is to save the URLs in a document, make the changes and paste it back in._
 
-You can also tweak the presentation of the App by adding CSS statements to the CSS tab in the CLR Browser's Properties. Here is an example of how to change the color of the track on the TrackMap Widget.Note the use of !important to get it to override the built in value.
+You can also tweak the presentation of the App by adding CSS statements to the CSS tab in the CLR Browser's (BrowserSource) Properties. Here is an example of how to change the color of the track on the TrackMap Widget.Note the use of !important to get it to override the built in value.
 ```
 .SIMRacingApps-Widget-TrackMap-trackpathline-nobackground {
     stroke:           rgba(0,0,0,1) !important;
