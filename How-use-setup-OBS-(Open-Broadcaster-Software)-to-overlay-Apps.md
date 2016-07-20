@@ -20,6 +20,6 @@ You can also tweak the presentation of the App by adding CSS statements to the C
     stroke:           rgba(0,0,0,1) !important;
 }
 ```
-If !important doesn't work, you can also try adding CSS statments to your "Documents/SIMRacginApps/useroverrides.css" file. But, this file will also affect the App running outside of OBS. If that is what you want, then this file is the better place to make the CSS changes.
+If !important doesn't work, you can also try adding CSS statments to your "Documents/SIMRacingApps/useroverrides.css" file. But, this file will also affect the App running outside of OBS. If that is what you want, then this file is the better place to make the CSS changes.
 
 To discover the classes each App uses, I recommend launching the App with your browser, tweak the CSS from your browser's debugger and putting the changes in the useroverrides.css file. Then, only if you want it to apply to the streamed version , copy the CSS statements to the CSS tab in OBS.
