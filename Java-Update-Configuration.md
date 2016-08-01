@@ -1,9 +1,9 @@
 # Disable Automatic Java Update
 When you install the Java Run-time, by default it will enable automatic updates. This is to primarily to make sure that your system will apply any updates as soon as they are released to minimize the possibility of your system being attacked from a vulnerability that they have found. But, if it updates while your SIM is running, it has been known to cause a black screen for several seconds or slow down the network.
 
-**I recommended turning off the automatic installation of updates for Java.**
+**I recommended turning off the automatic installation of updates for Java**.
 
-1. In the "Control Panel, Java -> Update" tab**. Change the "Notify Me:" to "Before downloading". 
+1. In the "Control Panel, Java -> Update" tab. Change the "Notify Me:" to "Before downloading". 
 1. You can also change the time it checks to when you are not likely to be racing by clicking the "Advanced" button. 
 1. Please **!!DO!!** apply these updates at a time that works best for you to keep your system safe. 
 
