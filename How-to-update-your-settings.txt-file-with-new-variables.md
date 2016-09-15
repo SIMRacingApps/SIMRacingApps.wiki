@@ -12,13 +12,8 @@ There are 2 ways to get the new stuff in your file.
 
 ### Expert: Copy new variables from the default.settings.txt file.
 
-You can also do this the other way around and copy new variables and comments from the default.settings.txt file into yours. To do this, you need to have a tool that can read the SIMRacingAppsServer...exe file. 7-Zip is the tool I use. (TODO: Once source is on GitHub, link to the default.settings.txt file).
+You can also do this the other way around and copy new variables and comments from the default.settings.txt file into yours. Open the source file [settings.txt](https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/default.settings.txt) with Notepad.
 
 1. Close down the server.
-1. Launch 7-Zip.
-1. Navigate to where your SIMRacingAppsServer...exe file is.
-1. Right click it, select "Open Inside".
-1. Navigate to "com/SIMRacingApps".
-1. Right click "default.settings.txt" and select "Open".
 1. Copy/Paste the new stuff to your "Documents/SIMRacingApps/settings.txt" file. Save the file.
 1. Restart the server.
