@@ -28,7 +28,7 @@ It is also possible to create files that are specific for a particular country b
 }
 ```
 
-The files are loaded in the following order and the contents are merged with the one before it. Therefore, you do not need to have all of the words in every file, only the first one. Using this method, it will fall back to the English translation if the word/phrase does not exist in one files loaded after it. After making a change and saving it, simply refresh the browser to see the results. Chrome is the best browser to use. What for the browser caching the previous values. Sometimes Ctrl-F5 can be used to override the cache.
+The files are loaded in the following order and the contents are merged with the one before it. Therefore, you do not need to have all of the words in every file, only the first one. Using this method, it will fall back to the English translation if the word/phrase does not exist in one files loaded after it. After making a change and saving it, simply refresh the browser to see the results. Chrome is the best browser to use. What for the browser caching the previous values. Sometimes Ctrl-F5 can be used to override the cache. The language the browser uses will be the same one that Windows uses. To override the language, connect to the server with the following URL (http://localhost?lang=de) and the language of your choice.
 
 1. text-en.json
 1. text-en_US.json
