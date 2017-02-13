@@ -35,4 +35,4 @@ The files are loaded in the following order and the contents are merged with the
 1. text-{language}.json
 1. text-{language}_{country}.json
 
-Once you are finished translating, consider send the files back to me so others can enjoy the fruits of your work. And I'll be sure to mention your name in the credits. Thank You.
+Once you are finished translating, consider sending the files back to me so others can enjoy the fruits of your work. I'll be sure to mention your name in the credits. Thank You.
