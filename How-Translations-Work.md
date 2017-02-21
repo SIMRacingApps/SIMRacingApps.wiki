@@ -20,6 +20,14 @@ Simply change the text on the right side to translate.
 
 There may be multiple words or phrases in the file, so be careful not to change the formatting. Only change the text on the right that is between the double quotes.
 
+If the translation requires special characters, then you need to use the Unicode escape sequence of "\uXXXX". To find the correct code refer to [Unicode-Table](http://unicode-table.com). For example to embed a "&#228;" use \u00e4.
+
+```
+{
+    "RELATIVE":       "Abst\u00e4nde/ Relative",
+}
+```
+
 It is also possible to create files that are specific for a particular country by adding the country code into the name. For example, "text-en_UK.json".
 
 ```
