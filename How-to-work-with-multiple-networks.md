@@ -1,0 +1,5 @@
+If your computer has multiple network connections active at the same time, such as wired Eithernet, WiFi, or even VPN, then SRA will pick the first network it finds. If that is not the correct network, then you need to add the IP Address to the settings.txt file like this.
+
+IP = 192.168.1.99
+
+NOTE: This is just an example. SRA will list all of your IP addresses found in the log.
