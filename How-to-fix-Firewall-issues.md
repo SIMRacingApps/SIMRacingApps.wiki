@@ -6,6 +6,8 @@ First, if you are running the Window's Firewall, then this is the prompt I'm ref
 What clicking "allow" actually did is added an entry to the Window's Firewall Allowed apps and feature list for "Java(TM) Platform SE binary". If you have updated Java, there may be more than one entry. Here is a screen shot after selecting it and clicking on the "Details" button so you can see what version it refers to.
 [[images/Screen Shot 03-14-17 at 07.24 PM.PNG]]
 
+The left check mark needs to be checked. That enables the rule. Uncheck it to disable the rule.
+
 How come it only selected the "private" column? This is because I have my home network setup as a private network. If yours is a public network, then the "public" column should be checked. To change the settings, click the "Change settings" button first. I do NOT recommend checking the "public" column if the computer is a laptop that you can take and connect it to public networks. Checking "public" on a desktop would be OK as long as it is connected to your home network. 
 
 But what if your network at your home was setup as "public"? Here's how you tell. Open the "Network and Connection Center" by right clicking the network icon in the windows tray and opening it. You will see a screen like this, showing mine is setup as "Private Network".
