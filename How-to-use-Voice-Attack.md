@@ -1,4 +1,4 @@
-Voice Attack is speech recognition software that can respond to voice commands. It can be found at http://www.voiceattack.com. There is a trial version that is limited to 20 commmands, but the paid version (USD$10 at the time of this post) is well worth it to get unlimited commands.
+Voice Attack is speech recognition software that can respond to voice commands. It can be found at http://www.voiceattack.com. There is a trial version that is limited to 20 commmands, but the paid version (USD$10 at the time of this post) is well worth it to get unlimited commands. You also have to use the registered version to be able to import the profile I have provided in the releases.
 
 You can use VA to control other applications by sending key strokes to them. But that can be problematic if the SIM is not in the right mode to receive those key strokes. So, when SIMRacingApps Server is running, you can use URLs to send/receive values to the SIM that will always work. A complete list of the URLs can be found in the API documentation at http://simracingapps.com/docs/JavaScriptDoc/index.html.
 
