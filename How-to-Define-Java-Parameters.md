@@ -28,7 +28,7 @@ Other parameters you might find useful are:
 ### -Duser.country=DE
 ### -Duser.language=de
 
-To see all the possible parameters, go to a CMD window and type "java -?". It is beyond the scope of this article to explain what they all mean. But I will update this page, if I find any of them help SRA specifically, and how to use them.
+To see all the possible parameters, go to a CMD window and type "java -?" and/or "java -X". It is beyond the scope of this article to explain what they all mean. But I will update this page, if I find any of them help SRA specifically, and how to use them.
 
 **It should go without saying, but if you download a new version of the server, you will need to also copy your file to the new name as well. This has the nice feature that you can have different options for different versions and easily run the version of your choice.**
 
