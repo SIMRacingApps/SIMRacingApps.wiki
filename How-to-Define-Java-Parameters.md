@@ -8,6 +8,8 @@ or
 SIMRacingAppsServer_1.2_Build_BETA-2017.03.18.exe
 ``
 
+**NOTE: If you cannot see the .exe extension, then you need to enable that in the windows file mananger under the view menu and select File name Extensions.**
+
 To change or add a Java parameter, create a file with the same name, but a different extension, in the same folder as the .exe file. The new extension is ".l4j.ini". For example:
 
 ``
