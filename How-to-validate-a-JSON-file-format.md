@@ -3,3 +3,6 @@ All of the configuration files that have a .json extension can be validated by p
 You can also use, http://jsonlint.com, as a formatter for easier reading.
 
 If you are getting JSON formatted results back from the SRA webserver, then I recommend using Chrome and installing the plugin called, JSON Formatter. It can be found in the Chrome Store at https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?utm_source=chrome-app-launcher-info-dialog.
+
+# File Extensions are hidden
+A common issue with creating json files is Windows has the file name extensions hidden by default. Therefore, the file you see will show "StandingsBanner.json" but in reality it's actually named "StandingsBanner.json.txt". In windows explorer, click on the "View" tab and there's an option called "File name extensions". Check that option and now you can see the actual file's name. Now rename it to "StandingsBanner.json" without the .txt extension and everything will is good to go.
