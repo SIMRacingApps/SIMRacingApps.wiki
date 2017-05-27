@@ -5,3 +5,9 @@ Welcome to the SIMRacingApps wiki!
 SIMRacingApps is a collection of Apps and Widgets that display various information about the SIM you are playing. The main web site can be found at [SIMRacingApps.com](http://SIMRacingApps.com).
 
 This Wiki is designed to help with common issues when using SIMRacingApps. Each page listed on the right in the pages section, should illustrate an issue and a solution.
+
+After downloading the Server from the website, all you have to do is simply run it. I creates a local web server on your computer that can be accessed by any browser on any device, tablet or phone, that is connected to the same WiFi network. The most common error for the Server not working is Port 80 is in use. Click [here](https://github.com/SIMRacingApps/SIMRacingApps/wiki/Port-80-in-use-by-another-process) to resolve that issue. 
+
+Many common issues are documented on this Wiki. Just look on the right for a list. If you are still having problems, then please join our Facebook group at, http://www.facebook.com/groups/SIMRacingApps and post your issue there.
+
+Enjoy
