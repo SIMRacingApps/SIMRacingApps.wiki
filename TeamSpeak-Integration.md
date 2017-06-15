@@ -4,6 +4,7 @@ Currently, your car number is added to your alias and some of the Apps will show
 
 # SIMRacingApps Settings #
 ```
+teamspeak = Y or N - To enable or disable the TeamSpeak integration. Default is Y.
 teamspeak-client = The host where TeamSpeak is running. Default is localhost.
 teamspeak-carnumber = Does SRA prepend you car number to your alias. Default is Yes.
 ```
