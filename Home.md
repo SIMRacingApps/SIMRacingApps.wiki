@@ -10,6 +10,8 @@ After downloading the Server from the website, all you have to do is simply run 
 
 # Common Issues
 
+Troubleshooting steps can be found at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Browser-Cannot-Connect.
+
 To customize SIMRacingApps take a look at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Settings.
 
 The most common error for the Server not working is Port 80 is in use. Go to https://github.com/SIMRacingApps/SIMRacingApps/wiki/Port-80-in-use-by-another-process to resolve that issue. 
