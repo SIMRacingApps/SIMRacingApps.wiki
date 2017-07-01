@@ -39,4 +39,4 @@ It could be your device has gone bad or doesn't have a great WiFi signal or just
 To launch an App or Widget, you need to click on the picture/icon. Clicking on the description only opens the help page and you cannot launch it from the help page.
 
 ## Apps do not remember where I put them or what size they were.
-Due to security reasons, browsers do not allow this level of control over them from an App. But, you do not have to use a browser. You can use another client called Electron, that can remember where your Apps were. How to install and configure this client can be found at https://Electron.SIMRacingApps.com.
+Due to security reasons, browsers do not allow this level of control over them from an App. But, you do not have to use a browser. You can use another client called Electron, that can remember where your Apps were. How to install and configure this client can be found at http://Electron.SIMRacingApps.com.
