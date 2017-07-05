@@ -1,1 +1,1 @@
-I have written the document for this in the SIMRacingApps Group on Facebook. You will need to join the group to see the file. Here is the link, https://www.facebook.com/notes/simracingapps/electron-a-html-client-for-simracingapps/1566870046675409.
+I have written the document for this in the SIMRacingApps Notes on Facebook. Here is the link, https://www.facebook.com/notes/simracingapps/electron-a-html-client-for-simracingapps/1196997937076853/.
