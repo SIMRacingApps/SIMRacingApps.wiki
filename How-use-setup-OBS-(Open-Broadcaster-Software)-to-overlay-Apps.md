@@ -13,6 +13,7 @@ http://localhost/SIMRacingApps/apps/WidgetLoader?widget=TrackMap&MAPLAYER=none&S
 Depending on the App, there are parameters that you can add to customize it. One parameter that all Apps support is "BACKGROUNDCOLOR". You can make the background color any color you want, even "transparent" by adding the parameter to the URL. Here is an example to make it transparent. Note: any CSS color statement is accepted here, including rgb and rgba. Using the #ffffff format is tricky because the # is special an must be escaped as %23ffffff. Refer to (http://wiki.SIMRacingApps.com/How-to-add-options-to-the-URL) for more options.
 ```
 http://localhost/SIMRacingApps/apps/WidgetLoader?widget=TrackMap&MAPLAYER=none&SHOWMAP=false&BACKGROUNDCOLOR=transparent
+http://localhost/SIMRacingApps/apps/WidgetLoader?widget=StandingsBanner&SHOWSHORTNAME=N&BACKGROUNDCOLOR=transparent
 ```
 **BUG IN OBS Classic Only**: _If you edit the properties of the CLR Browser after you added the URL and saved it, it does not show the entire URL after the question mark(?). It is still there, but you cannot see it. That makes it hard to tweak it after you have saved it. My only recommendation is to save the URLs in a document, make the changes and paste it back in._
 
