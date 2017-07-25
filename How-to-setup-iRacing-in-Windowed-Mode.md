@@ -2,6 +2,8 @@ iRacing can be configured to run in Windowed Mode and still be full screen.
 
 To do this, in your Documents\iRacing\app.ini file, set the following variables in the [Graphics DX11] section. Please keep a backup copy of this file before you change it for reference. This example is for 1 monitor.
 
+_**Note: Only edit this file when iRacing is not running. Otherwise, when it exits, it will overwrite your changes.**_
+
 ```
 [Graphics DX11]
 fullScreen=0                   ;0=windowed mode, 1=full screen mode (other variables are not used in full screen mode)
