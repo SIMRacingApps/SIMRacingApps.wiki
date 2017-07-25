@@ -1,8 +1,9 @@
 iRacing can be configured to run in Windowed Mode and still be full screen.
 
-To do this, in your Documents\iRacing\app.ini file, set the following variables in the [Graphics] or [Graphics DX11] sections. Please keep a backup copy of this file before you change it for reference. This example is for 1 monitor.
+To do this, in your Documents\iRacing\app.ini file, set the following variables in the [Graphics DX11] section. Please keep a backup copy of this file before you change it for reference. This example is for 1 monitor.
 
 ```
+[Graphics DX11]
 fullScreen=0                   ;0=windowed mode, 1=full screen mode (other variables are not used in full screen mode)
 border=0                       ;0=no borders or header, 1=header visible.
 reduceFramerateWhenFocusLost=0 ;Set to zero so iRacing will not slow down while clicking an App
@@ -14,5 +15,6 @@ windowedHeight=1080            ;optional, will only be used if not maximized. Se
 ```
 Also in the [Audio] section.
 ```
+[Audio]
 muteWhenFocusLost=0            ;set this to 0 to hear sim sounds when another program has the keyboard focus
 ```
