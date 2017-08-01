@@ -21,14 +21,14 @@ The Server must be running on the same computer as your Simulator. It's best to 
 # Other Devices
 The next steps are only needed if you are trying to connect to the Server from a different device, such as, an iPad, Tablet or Phone and it is not connecting. SRA is designed to only work when the SRA Server is running on the same network as the devices that need to connect to it. 
 
-## Your Firewall may be configured wrong. 
-There are several 3rd party firewalls, such as, McAfee and Norton. I do not use any of them and I cannot help you configure them. These instructions are for Window's built in firewall, but, the same principles should apply to the others. When you ran the Server for the first time a popup window should have asked you to "Allow access" for java.exe to communicate with either your private or public network. You should click "Allow access". You can see this page, [How-to-fix-Firewall-issues](https://github.com/SIMRacingApps/SIMRacingApps/wiki/How-to-fix-Firewall-issues), to trouble shoot and either change or verify your settings.
-
 ## Is your device on WiFi?
 In order for your device to connect to the SRA server, they both must be connected to the same Network/Wifi. One way to confirm this is true, is the first 3 numbers in the Server's IP address and the Device's IP address must be the same. The 4th number must be different. If your devices is on Wifi and this is not true, then your network may be beyond my ability to fix it. Please find a friend who can help you.
 
 ## Did you type in the correct address
 The address to use is displayed on the SRA Server's Window Title. This will include the prefix, "http://", the IP address, "xxx.xxx.xxx.xxx" and optionally a port, ":yyyy". Open a Web Browser on your device and type in the address shown.
+
+## Your Firewall may be configured wrong. 
+There are several 3rd party firewalls, such as, McAfee and Norton. I do not use any of them and I cannot help you configure them. These instructions are for Window's built in firewall, but, the same principles should apply to the others. When you ran the Server for the first time a popup window should have asked you to "Allow access" for java.exe to communicate with either your private or public network. You should click "Allow access". You can see this page, [How-to-fix-Firewall-issues](https://github.com/SIMRacingApps/SIMRacingApps/wiki/How-to-fix-Firewall-issues), to trouble shoot and either change or verify your settings.
 
 ## Was working, now it's not.
 Could your original Server address have changed? It is possible that your network will assign a different IP address each time you connect to it. If that's so, you will have to use the new address to connect to the Server. If you find this is too frustrating, then you can set the IP address of the computer running the Server to a static one. Here is a website that will show you how to do it, https://www.howtogeek.com/howto/19249/how-to-assign-a-static-ip-address-in-xp-vista-or-windows-7. Just make sure the IP address you choose is not within the DCHP range of your router. Seek your router's documentation on how to know what the range is. There are so many different routers, I cannot possibly document how to do that here.
