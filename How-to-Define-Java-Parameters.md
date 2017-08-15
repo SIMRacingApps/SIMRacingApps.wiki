@@ -37,3 +37,6 @@ To see all the possible parameters, go to a CMD window and type "java -?" and "j
 P.S. Please send me any good options you have found has helped you and I will pass it along to others. 
 
 P.S.S. Also note, that some options are specific to a particular version of Java or Vendor. Unless noted otherwise, these all apply to the Oracle (previously Sun Microsystems) version of the Java Runtime.
+
+### Windows Task Manager
+To see if the memory changes took affect, you need to open Windows Task Manager and go to the "details" tab. Right click on the column header and select "Select Columns". From this list put a check mark on "Commit Size" and "Command Line". "Command Line" should show my initial memory sizes and the ones you specified. Java will use the last one found on the command line. "Commit Size" will roughly relate to the -Xmx setting. "Memory (Private Working Set)" will roughly relate to -Xms setting.
