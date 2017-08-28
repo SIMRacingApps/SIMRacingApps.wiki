@@ -18,6 +18,10 @@ The most common error for the Server not working is Port 80 is in use. Go to htt
 
 # My Issue is not Documented in this Wiki
 
-Many common issues are documented on this Wiki. Just look on the right for a list. If you are still having problems, then please join our Facebook group at, http://www.facebook.com/groups/SIMRacingApps and post your issue there.
+Many common issues are documented on this Wiki. Just look on the right for a list.
+
+The log file may help you determine your issue. It can be found in the Documents\SIMRacingApps\logs folder on the same computer as the server. If that doesn't help, attach the latest log file to an email to support@simracingapps.com along with any other information you can give, such as screen shots.
+
+If you are still having problems, then please join our Facebook group at, http://www.facebook.com/groups/SIMRacingApps and post your issue there.
 
 Enjoy
