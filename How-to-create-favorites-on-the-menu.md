@@ -45,9 +45,14 @@ If you want to have your description displayed in different languages, then you 
 ## url
 The url is the path to the WidgetLoader. The url in the sample file is "apps/WidgetLoader?widget=FuelTank&". The best way to get this information, is to run the standard Widget and look at the URL. For example, this is what you get when you launch the standard FuelTank Widget.
 ```
-http://localhost/SIMRacingApps/apps/WidgetLoader?widget=FuelTank&PitCommandsSIMController=false&SHOWALTLAPSTOAVERAGE=true
+apps/WidgetLoader?widget=FuelTank&PitCommandsSIMController=false&SHOWALTLAPSTOAVERAGE=true
 ```
 Note how you only need what's relative to "SIMRacingApps" with only the "widget" argument listed followed by an ampersand(&).
+
+## External URLs
+As of version 1.6, external URLs are supported. This way you can have any website in an SRA window while you are racing.
+One use for this is to display the Discord Overlay. Please see this post in the SIMRacingAppsBETA group, https://www.facebook.com/groups/SIMRacingAppsBETA/931302117027930/
+
 ## icon
 The icon is the path to the image to display on the main menu. The icon path in the sample file is "favorites/MyFuelTank-icon.png". You can use any image format the browser can display, like png, jpg, gif, etc. You can create them using any tool, but what I do, is simply take a screen grab of the widget using a tool like "Snipping Tool", which comes with Windows 10.
 If you prefer to just use the existing icon, use this as the path. Just replace "FuelTank" in this example, with the widget name you are using.
