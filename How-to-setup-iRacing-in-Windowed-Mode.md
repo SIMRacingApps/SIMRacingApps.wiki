@@ -18,3 +18,13 @@ windowedHeight=1080            ;optional, will only be used if not maximized. Se
 [Audio]
 muteWhenFocusLost=0            ;set this to 0 to hear sim sounds when another program has the keyboard focus
 ```
+
+# Triple Screens
+Probably the only thing you will change from above is the following
+
+```
+[Graphics DX11]
+windowedWidth=5760             ;optional, will only be used if not maximized. Set to your dimension.
+deviceIdx=0                    ;which adapter. Depends on how many monitors you have. If 0 doesn't work, try 1.
+                               ;This is also used in fullscreen mode, so you probably do not have to change it.
+```
