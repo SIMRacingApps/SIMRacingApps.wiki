@@ -8,12 +8,20 @@ This Wiki is designed to help with common issues when using SIMRacingApps. Each 
 
 After downloading the Server from the website, all you have to do is simply run it. I creates a local web server on your computer that can be accessed by any browser on any device, tablet or phone, that is connected to the same WiFi network. 
 
+## How to overlay Apps on the SIM's screen
+
+To be able to see the Apps on top of the SIM's screen, you must configure the SIM to run in Windowed mode
+- iRacing = https://github.com/SIMRacingApps/SIMRacingApps/wiki/How-to-setup-iRacing-in-Windowed-Mode
+
 # Common Issues
 
+## Browser Cannot Connect
 Troubleshooting steps can be found at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Browser-Cannot-Connect.
 
+## How to customize. Where are the settings?
 To customize SIMRacingApps take a look at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Settings.
 
+## Port is in use
 The most common error for the Server not working is Port 80 is in use. Go to https://github.com/SIMRacingApps/SIMRacingApps/wiki/Port-80-in-use-by-another-process to resolve that issue. 
 
 # My Issue is not Documented in this Wiki
