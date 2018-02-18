@@ -24,6 +24,10 @@ To customize SIMRacingApps take a look at https://github.com/SIMRacingApps/SIMRa
 ## Port is in use
 The most common error for the Server not working is Port 80 is in use. Go to https://github.com/SIMRacingApps/SIMRacingApps/wiki/Port-80-in-use-by-another-process to resolve that issue. 
 
+# I have no sound
+See this page on how to customize how SRA uses your sound devices. 
+https://github.com/SIMRacingApps/SIMRacingApps/wiki/Sound-Devices
+
 # My Issue is not Documented in this Wiki
 
 Many common issues are documented on this Wiki. Just look on the right for a list.
