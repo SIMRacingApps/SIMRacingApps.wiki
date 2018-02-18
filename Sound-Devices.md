@@ -38,8 +38,8 @@ shift-volume = 70
 Same as volume, sound can be turned on and off completely or by sound.
 ```
 sound = N
-sounds-pit-count-down = N
-sounds-pit-road-speed = N
+sounds-pitcountdown = N
+sounds-pitroadspeed = N
 sounds-shift = N
 ```
 You can also set the volume to zero, to turn off a sound.
