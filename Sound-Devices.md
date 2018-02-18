@@ -1,27 +1,5 @@
 Windows can have many sound devices. SRA by default, will use the sound device that is the Windows default. If you want SRA to use a different device, like your headphones, then you'll need to know the name of the device so you can change it.
 
-# How to change the volume
-Each SRA sound can have it's own volume. Also, there is a master volume to control them all at the same time. These two settings work together.
-
-Volume values should be between 0.00 to 1.00, or between 2 to 100. It represents the percentage of max volume of the device.
-```
-sound-volume = 100
-pit-count-down-volume = 90
-pit-road-speed-volume = 60
-shift-volume = 70
-```
-
-# How to turn off a sound
-Same as volume, sound can be turned on and off completely or by sound.
-```
-sound = N
-sounds-pit-count-down = N
-sounds-pit-road-speed = N
-sounds-shift = N
-```
-You can also set the volume to zero, to turn off a sound.
-
-
 # How to find the names of your sound devices.
 On the SRA menu, scroll down to the documentation section and you'll find a like to your server log. Withing the first 100 lines, you will find the listed, like in the example:
 ```
@@ -45,3 +23,23 @@ pit-count-down-device = Headphones (Rift Audio)
 or
 pit-count-down-device - 2
 ```
+# How to change the volume
+Each SRA sound can have it's own volume. Also, there is a master volume to control them all at the same time. These two settings work together.
+
+Volume values should be between 0.00 to 1.00, or between 2 to 100. It represents the percentage of max volume of the device.
+```
+sound-volume = 100
+pit-count-down-volume = 90
+pit-road-speed-volume = 60
+shift-volume = 70
+```
+
+# How to turn off a sound
+Same as volume, sound can be turned on and off completely or by sound.
+```
+sound = N
+sounds-pit-count-down = N
+sounds-pit-road-speed = N
+sounds-shift = N
+```
+You can also set the volume to zero, to turn off a sound.
