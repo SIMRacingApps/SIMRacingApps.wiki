@@ -1,7 +1,7 @@
 Windows can have many sound devices. SRA by default, will use the sound device that is the Windows default. If you want SRA to use a different device, like your headphones, then you'll need to know the name of the device so you can change it.
 
 # How to find the names of your sound devices.
-On the SRA menu, scroll down to the documentation section and you'll find a link to your server log. Withing the first 100 lines, you will find the listed, like in the example:
+On the SRA menu, scroll down to the documentation section and you'll find a link to your server log. Withing the first 100 lines, you will find the sound devices listed, like in this example:
 ```
 20180217210625.058: INFO   : Sound Device[0] = [Primary Sound Driver]: com.SIMRacingApps.Util.Sound.loadMixers(Sound.java:320)[main]
 20180217210625.059: INFO   : Sound Device[1] = [Speakers (4- Logitech G430 Gaming Headset)]: com.SIMRacingApps.Util.Sound.loadMixers(Sound.java:320)[main]
