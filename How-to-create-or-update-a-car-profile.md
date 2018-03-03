@@ -1,4 +1,4 @@
-Although I have good intentions of keeping up to date with all that I could be supporting one day, I know that day will come where I cannot keep up. That's where you, the community, will have to pitch in and help out all the others. So, here are the steps to create or update a cars profile and make it available for others as well as yourself.
+Although I have good intentions of keeping up to date with all the SIMs that I could be supporting one day, I know that day will come where I cannot keep up. That's where you, the community, will have to pitch in and help out me and all the othe users. So, here are the steps to create or update a car's profile and make it available for others as well as yourself.
 
 # Base Profile
 The base profile is what SIMRacingApps will load first. Then the SIM's profile will be merged with the base, replacing the entries that match. This means to create a new profile for the SIM, you only have to have entries that are different. The base profile can be found at https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Car.json
@@ -51,6 +51,7 @@ All of the gauges are defined in this file. Here is an example of the WaterTemp.
 ```
 1. Description: The description of the car if the SIM doesn't provide one.
 1. MfrLogo: A relative path to the manufacture's logo. Try to keep this in one place for all SIMs at com/SIMRacingApps/Cars.
+1. "Gauge": { "default": ... } - The default section under the gauge is for the track that these settings apply to. All gauges should have a "default" track and possibly other tracks as well. I've seen where the values for a car will change based on the track you are running the car on. This facilitates being able to define it to that level.
 1. Name: The name of the gauge. Shown on all guages
 1. TypeName: Addition information that could be show on a gauge.
 1. UOM: The unit of measure that these values are in.
@@ -64,11 +65,15 @@ All of the gauges are defined in this file. Here is an example of the WaterTemp.
 1. States: A list of "Start" and "End" pairs of that gauges will use to show different colors or blinking. "Start" is inclusive and "End" is exclusive. Different gauges have different states that you must define. Sometimes, the SIM can provide these values and will overwrite yours.
 
 # Testing
-To test the profile the SIMRacingApps server must be restarted after each change. Load up the gauges and get in the car and test them. Try to force the gauges into their states, such as overheating.
+To test the profile the SIMRacingApps server must be restarted after each change. Load up the gauges and get in the car and test them. Try to force the gauges into each of their states, such as overheating.
 
 # Distribution
 To distribute the profile to others, follow these steps:
 1. From File Explorer, navigate to your Documents/SIMRacingApps folder. 
+1. Verify the only thing under the "com" folder are the files you want to distribute.
 1. Right click on the "com" folder and select "Send to -> Compressed (zipped) folder".
-1. Rename the com.zip file that it creates to the car's name with a ".sra" extension. For example: vwbeetlegrc.sra
-1. On the Facebook group in the files section, http://facebook.com/groups/SIMRacingApps/files, create a new file and upload the .sra file.
+1. Rename the com.zip file, that it creates, to the car's name with a ".sra" extension. For example: vwbeetlegrc.sra
+1. On the Facebook group in the files section, http://facebook.com/groups/SIMRacingApps/files, select Upload File and select the .sra file you just created.
+1. Give some instructions to on how to apply the profile, by loading it from the SIMRacingApps menu at the very bottom.
+
+# Thanks for you help
