@@ -19,7 +19,7 @@ Documents/SIMRacingApps/com/SIMRacingApps/SIMPlugins/iRacing/Cars
 Copy the base profile to Cars folder you just created and name it according to how the SIM names the car. Leave the .json extension on the file. For example, vwbeetlegrc.json.
 
 # Modify the settings
-All of the gauges are defined in this file. Here is an example of the watertemp.
+All of the gauges are defined in this file. Here is an example of the WaterTemp.
 ```
 {
     "Copyright":   "Copyright (C) 2015 - 2017 Jeffrey Gilliam",
@@ -62,3 +62,13 @@ All of the gauges are defined in this file. Here is an example of the watertemp.
 1. MinorIncrement: How often to show the minor(shorter) marks on the gauge.
 1. StateAscending: true if goes from WARNING state to CRITICAL state by increasing valuse. false if decreasing.
 1. States: A list of "Start" and "End" pairs of that gauges will use to show different colors or blinking. "Start" is inclusive and "End" is exclusive. Different gauges have different states that you must define. Sometimes, the SIM can provide these values and will overwrite yours.
+
+# Testing
+To test the profile the SIMRacingApps server must be restarted after each change. Load up the gauges and get in the car and test them. Try to force the gauges into their states, such as overheating.
+
+# Distribution
+To distribute the profile to others, follow these steps:
+1. From File Explorer, navigate to your Documents/SIMRacingApps folder. 
+1. Right click on the "com" folder and select "Send to -> Compressed (zipped) folder".
+1. Rename the com.zip file that it creates to the car's name with a ".sra" extension. For example: vwbeetlegrc.sra
+1. On the Facebook group in the files section, http://facebook.com/groups/SIMRacingApps/files, create a new file and upload the .sra file.
