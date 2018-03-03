@@ -64,6 +64,9 @@ All of the gauges are defined in this file. Here is an example of the WaterTemp.
 1. StateAscending: true if goes from WARNING state to CRITICAL state by increasing valuse. false if decreasing.
 1. States: A list of "Start" and "End" pairs of that gauges will use to show different colors or blinking. "Start" is inclusive and "End" is exclusive. Different gauges have different states that you must define. Sometimes, the SIM can provide these values and will overwrite yours.
 
+# JSON Validation
+It is easy to get the syntax of JSON wrong. I use, https://jsonlint.com, and paste the contents of the file and select "Validate JSON". It will let you know where the problems are.
+
 # Testing
 To test the profile the SIMRacingApps server must be restarted after each change. Load up the gauges and get in the car and test them. Try to force the gauges into each of their states, such as overheating.
 
