@@ -38,6 +38,6 @@ If you are still having problems, let the community help you out by joining our 
 
 # Sending the logs and/or screen shots to us
 
-
+See this page, https://github.com/SIMRacingApps/SIMRacingApps/wiki/How-to-send-logs-and-screen-shots-to-us
 
 Enjoy
