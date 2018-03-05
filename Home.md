@@ -4,7 +4,7 @@ Welcome to the SIMRacingApps wiki!
 
 SIMRacingApps is a collection of Apps and Widgets that display various information about the SIM you are playing. The main web site can be found at [SIMRacingApps.com](http://SIMRacingApps.com).
 
-This Wiki is designed to help with common issues when using SIMRacingApps. Each page listed on the right in the pages section, should illustrate an issue and a solution.
+This Wiki is designed to help with common issues when using SIMRacingApps. Each page listed on the right in the pages section, should illustrate an issue and a solution. Be sure to click on "Show x more pages" to see them all.
 
 After downloading the Server from the website, all you have to do is simply run it. I creates a local web server on your computer that can be accessed by any browser on any device, tablet or phone, that is connected to the same WiFi network. 
 
