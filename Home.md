@@ -30,10 +30,14 @@ https://github.com/SIMRacingApps/SIMRacingApps/wiki/Sound-Devices
 
 # My Issue is not Documented in this Wiki
 
-Many common issues are documented on this Wiki. Just look on the right for a list.
+Many common issues are documented on this Wiki. Just look on the right for a list. You will have to expand the list by clicking "Show x more pages".
 
-The log file may help you determine your issue. It can be found in the Documents\SIMRacingApps\logs folder on the same computer as the server. If that doesn't help, attach the latest log file to an email to support@simracingapps.com along with any other information you can give, such as screen shots.
+The log file may help you determine your issue. If the SIMRacingApps menu is working, you will find it near the end of the list of widgets in the documentation sections. You can look at it from any browser. Look for lines that say "ERROR" or even "WARNING".
 
-If you are still having problems, then please join our Facebook group at, http://www.facebook.com/groups/SIMRacingApps and post your issue there.
+If you are still having problems, let the community help you out by joining our Facebook group at, http://www.facebook.com/groups/SIMRacingApps and post your issue there.
+
+# Sending the logs and/or screen shots to us
+
+
 
 Enjoy
