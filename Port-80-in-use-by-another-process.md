@@ -9,7 +9,7 @@ When port 80, the SIMRacingAppsServer's default port, is being used by another p
 1. Take note of the new address in the title of the server window. You will need to use it to connect to the server from your browser. This will typically come in the form of "http://IP_ADDRESS:PORT". So, you may ask, why didn't I have to specify the port when it was set to 80? The answer has to do with that's the default port all web servers should be using. So, do not complicate the user experience by requiring them the enter a port in the address. So, when you pick a port other than 80, you have to specify it.
 
 ## Electron
-If you are using Electron, you will need to create a shortcut and add the -port option. Follow this steps.
+If you are starting Electron manually (such as from another device), you will need to create a shortcut and add the -port option. Follow this steps.
 1. From Windows Explorer, right click the "startapps.bat" file and select create shortcut.
 1. Right click on the shortcut that was created and select Properties.
 1. In the "Target" field add the option "-port 8080" to the end of the line separated with spaces.
