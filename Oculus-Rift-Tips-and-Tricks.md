@@ -7,3 +7,4 @@ In the SRA settings, change the sound device to the Rift.
 ```
 sound-device = Headphones (Rift Audio)
 ```
+For more details on managing sound device see https://github.com/SIMRacingApps/SIMRacingApps/wiki/Sound-Devices
