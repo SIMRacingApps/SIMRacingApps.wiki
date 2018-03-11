@@ -16,3 +16,5 @@ Do not post your logs to the Facebook group.
 Windows 10 has a tool built in called the "Snipping Tool". Click the "Start" button and you can find it under the "Windows Accessories" or start typing "Snipping Tool" to find it. Once it opens, select the mode you want to use. After you have selected what to grab, then a new window will open with the image you captured. From there, you will have options to copy it to the clip board or save it to a file.
 
 You can also press Ctrl-PrintScreen to get an image of your screen into the clip board. Then try pasting it into the email or Facebook message.
+
+Taking a picture of your screen with your phone and sending it in the message works as well.
