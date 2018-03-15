@@ -15,6 +15,28 @@ To be able to see the Apps on top of the SIM's screen, you must configure the SI
 
 # Common Issues
 
+## Cannot find SIMRacingAppsServer....exe file after downloading
+
+These steps assume you are using Microsoft's Edge browser. Others will be similar.
+
+1. Go to http://downloads.simracingapps.com
+1. Click on the file SIMRacingAppsServer...exe to download it.
+1. When prompted for "run, save, cancel", select "save". This should put it in your downloads folder. If you want to save it somewhere else, click the up arrow beside the "save" button and change where to save it.
+1. Once file has been downloaded you will see options to "run, open folder, view downloads". Click on "Open folder".
+1. Note this folder is where you will find it later. You can optionally (recomended) drag the file to your desktop as well.
+
+## Anti-Virus or Windows Defender protected your PC
+
+After downloading a new version of the server and you are running it for the first time, your anti-virus software or Windows Defender may complain about it being unsafe. As long as you downloaded it from GitHub or from http://SIMRacingApps.com, I assure you it is safe. Do not trust it from other sources. I do not know what the procedure is for all anti-virus software, but here are the steps allow it to run when Windows Defender complains. Other software will have similar steps.
+
+1. Windows displays the message "Windows protected your PC".
+1. If you don't see the "Run Anyway" button, click the link called "More Info".
+1. Click the "Run Anyway" button
+
+## Windows Firewall is asking me to allow
+
+When you run the SIMRacingAppsServer....exe for the first time or you have updated Java, Windows Firewall (or competitor) will ask you to "Allow access" or "Cancel" the server from running on your network. You must select "Allow". See, https://github.com/SIMRacingApps/SIMRacingApps/wiki/How-to-fix-Firewall-issues, for more information if you are having trouble connecting to the server.
+
 ## Browser Cannot Connect
 Troubleshooting steps can be found at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Browser-Cannot-Connect.
 
@@ -24,7 +46,7 @@ To customize SIMRacingApps take a look at https://github.com/SIMRacingApps/SIMRa
 ## Port is in use
 The most common error for the Server not working is Port 80 is in use. Go to https://github.com/SIMRacingApps/SIMRacingApps/wiki/Port-80-in-use-by-another-process to resolve that issue. 
 
-# I have no sound
+## I have no sound
 See this page on how to customize how SRA uses your sound devices. 
 https://github.com/SIMRacingApps/SIMRacingApps/wiki/Sound-Devices
 
