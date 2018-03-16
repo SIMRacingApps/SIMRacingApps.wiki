@@ -21,7 +21,9 @@ muteWhenFocusLost=0            ;set this to 0 to hear sim sounds when another pr
 ```
 
 # Triple Screens
-Probably the only thing you will change from above is the following. 
+
+## Windows combines your monitors
+If Windows has combined your monitors into one monitor, the only thing you will change from above is the following. 
 
 ```
 [Graphics DX11]
@@ -29,8 +31,10 @@ windowedWidth=5760             ;optional, will only be used if not maximized. Se
 deviceIdx=0                    ;which adapter. Depends on how many monitors you have. If 0 doesn't work, try 1.
                                ;This is also used in fullscreen mode, so you probably do not have to change it.
 ```
+## Windows see multiple monitors
+If Windows sees your monitors as separate monitors, you will want your windowedXPos and windowedYPos to be on the left most monitor of your triples. 0,0 will be the monitor that is set as your main. Assuming your resolution is 1920 x 1080 and your main monitor is the middle monitor, then the windowedXPos will be "-1920".
 
-You will want your windowedXPos and windowedYPos to be on the left most monitor of your triples. 0,0 will be the monitor that is set as your main. I have 4 monitors in the following configuration. All of them are 1920 x 1080.
+I have 4 monitors in the following configuration. All of them are 1920 x 1080.
 ```
   A
 B C D
