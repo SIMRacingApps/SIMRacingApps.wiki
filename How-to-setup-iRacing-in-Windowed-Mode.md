@@ -15,6 +15,7 @@ windowedXPos=0                 ;locate the window on the display you want it max
 windowedYPos=0                 ;locate the window on the display you want it maximized on.
 windowedWidth=1920             ;optional, will only be used if not maximized. Set to your dimension.
 windowedHeight=1080            ;optional, will only be used if not maximized. Set to your dimension.
+
 [Audio]
 muteWhenFocusLost=0            ;set this to 0 to hear sim sounds when another program has the keyboard focus
 ```
