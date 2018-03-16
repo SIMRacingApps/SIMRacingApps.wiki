@@ -20,11 +20,23 @@ muteWhenFocusLost=0            ;set this to 0 to hear sim sounds when another pr
 ```
 
 # Triple Screens
-Probably the only thing you will change from above is the following
+Probably the only thing you will change from above is the following. 
 
 ```
 [Graphics DX11]
 windowedWidth=5760             ;optional, will only be used if not maximized. Set to your dimension.
 deviceIdx=0                    ;which adapter. Depends on how many monitors you have. If 0 doesn't work, try 1.
                                ;This is also used in fullscreen mode, so you probably do not have to change it.
+```
+
+You will want your windowedXPos and windowedYPos to be on the left most monitor of your triples. 0,0 will be the monitor that is set as your main. I have 4 monitors in the following configuration. All of them are 1920 x 1080.
+```
+  A
+B C D
+```
+"A" is set as my main monitor. That means I have to set my X,Y as.
+```
+windowedXPos=-1920                      	; Window top left corner in windowed mode
+windowedYPos=1080                       	; Window top left corner in windowed mode
+
 ```
