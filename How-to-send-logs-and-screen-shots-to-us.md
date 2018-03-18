@@ -7,7 +7,7 @@ SIMRacingApps-1.log.txt  <<older
 SIMRacingApps-2.log.txt  <<even older
 ```
 ## Using Facebook "Send Message".
-On the Facebook page at http://facebook.com/SIMRacingApps, click "Send Message" button. In the message, click the "Add Files" paperclip icon to upload the log. You can also click the "Add Photos" icons to send screen shots. Some browser will even let you copy and paste screen shots.
+On the Facebook page at http://facebook.com/SIMRacingApps, click "Send Message" button. In the message, click the "Add Files" paperclip icon to upload the log. You can also click the "Add Photos" icons to send screen shots. Some browser will even let you copy and paste screen shots into the message.
 ## Using Email
 Attach the latest log file to an email to support@simracingapps.com along with any other information you can give, such as screen shots.
 ## Facebook Group
