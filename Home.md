@@ -8,6 +8,15 @@ This Wiki is designed to help with common issues when using SIMRacingApps. Each 
 
 After downloading the Server from the website, all you have to do is simply run it. I creates a local web server on your computer that can be accessed by any browser on any device, tablet or phone, that is connected to the same WiFi network. 
 
+## System requirements
+I recommend at least a quad core processor running at 2.8Ghz or better, with at least 8GB of memory to run the server and iRacing. And some tracks require more than than. You will need 12GB or better if you are going to run several Electron Apps/Widgets. SIMRacingApps does not use any of the GPU. Connections from other devices will not affect memory requirements and only a little more CPU.
+
+In iRacing's Graphics Settings, there's a slider at the bottom on how much memory it will use. Based on how much system memory you have, make sure you leave enough memory for SIMRacingApps and other processes. If you have SIMRacingApps up and running already, use the Window's Task Manager to see how much memory the server and electron is currently using and adjust as needed.
+
+The server will use around 300-500MB on same computer that the SIM is running. It will also use between 10-20% of the CPU. The server does not use the GPU.
+
+Electron will create a client process for each App/Widget you have running. How much memory they take, depends on how big they are and how many objects are in it. A small one will take around 15MB, where one that is full screen will use around 200MB. The sum of all the Electron processes determines how much memory you need to reserve for them in iRacing. Electron does not use the GPU. Needless to say, if you are barely getting iRacing to run on your computer, these processes will struggle to run. I run about 20 widgets and they use around 1GB of memory and about 10% of the CPU.
+
 ## How to overlay Apps on the SIM's screen
 
 To be able to see the Apps on top of the SIM's screen, you must configure the SIM to run in Windowed mode
