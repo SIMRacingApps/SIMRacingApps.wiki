@@ -25,7 +25,7 @@ To be able to see the Apps on top of the SIM's screen, you must configure the SI
 # Common Issues
 
 ## Cannot find SIMRacingAppsServer....exe file after downloading
-
+## How to download the server.
 These steps assume you are using Microsoft's Edge browser. Others will be similar.
 
 1. Go to http://downloads.simracingapps.com
