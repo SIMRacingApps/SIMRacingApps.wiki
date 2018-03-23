@@ -31,7 +31,7 @@ windowedWidth=5760             ;optional, will only be used if not maximized. Se
 deviceIdx=0                    ;which adapter. Depends on how many monitors you have. If 0 doesn't work, try 1.
                                ;This is also used in fullscreen mode, so you probably do not have to change it.
 ```
-## Windows see multiple monitors
+## Windows sees multiple monitors
 If Windows sees your monitors as separate monitors, you will want your windowedXPos and windowedYPos to be on the left most monitor of your triples. 0,0 will be the monitor that is set as your main. Assuming your resolution is 1920 x 1080 and your main monitor is the middle monitor, then the windowedXPos will be "-1920".
 
 I have 4 monitors in the following configuration. All of them are 1920 x 1080.
