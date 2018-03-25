@@ -1,7 +1,7 @@
 If you want to modify the content of an App or Widget, you can by making a copy of it in your Documents\SIMRacingApps folder. Below are the basic steps to copy the widget. But, there is more information about the design of Apps and Widgets on the main menu under the Documentation section.
 
 # CSS only
-If you only want to change the CSS, there's an easier way. Use the information below to look at the existing CSS file, then copy the class to your Documents\SIMRacingApps\useroverrides.css file. You can also get to this file from the main menu. If you need to modify other files, read on.
+If you only want to change the CSS, there's an easier way. Use the information below to look at the existing CSS file, then copy the class(es) to your Documents\SIMRacingApps\useroverrides.css file. You can also get to this file from the main menu. If you need to modify other files, read on.
 
 # Source Code
 The source code can be found here, https://github.com/SIMRacingApps/SIMRacingAppsWebContent. The apps folder contains the Apps and the widgets folder contains the Widgets.
