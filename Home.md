@@ -17,6 +17,11 @@ The server will use around 300-500MB on same computer that the SIM is running. I
 
 Electron will create a client process for each App/Widget you have running. How much memory they take, depends on how big they are and how many objects are in it. A small one will take around 15MB, where one that is full screen will use around 200MB. The sum of all the Electron processes determines how much memory you need to reserve for them in iRacing. Electron does not use the GPU. Needless to say, if you are barely getting iRacing to run on your computer, these processes will struggle to run. I run about 20 widgets and they use around 1GB of memory and about 10% of the CPU.
 
+# Performance issues, 64 Bit Java
+Performance issues, studdering, etc can be a multitude of things. Maybe you don't have enough memory, or your memory settings in iRacing need tweaking, or your CPU is not powerful enough. See the System Requirements above to see how to calculate all of that.
+
+One thing that has helped a lot of people, is updating Java to 64 Bit. Go to, https://github.com/SIMRacingApps/SIMRacingApps/wiki/Java-64-Bit-Installation, to learn how to tell if that will help you.
+
 ## How to overlay Apps on the SIM's screen
 
 To be able to see the Apps on top of the SIM's screen, you must configure the SIM to run in Windowed mode
