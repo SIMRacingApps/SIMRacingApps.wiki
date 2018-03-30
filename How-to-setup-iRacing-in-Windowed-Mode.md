@@ -20,6 +20,11 @@ windowedHeight=1080            ;optional, will only be used if not maximized. Se
 muteWhenFocusLost=0            ;set this to 0 to hear sim sounds when another program has the keyboard focus
 ```
 
+# Auto Hide Window's Task Bar
+If the task bar is in the way, you can get windows to hide it by following these steps. To use it later, just point at where the task bar would be and it will temporarily unuhide it.
+1. Right click on the Window's Task Bar and select "Task Bar Settings".
+2. Turn on the option to "Automatically hide the taskbar in desktop mode".
+
 # Triple Screens
 
 ## Windows combines your monitors
