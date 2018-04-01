@@ -21,7 +21,7 @@ Each sound can have it's own sound device. Same as above, just put the name of t
 ```
 pit-count-down-device = Headphones (Rift Audio)
 or
-pit-count-down-device - 2
+pit-count-down-device = 2
 ```
 # How to change the volume
 Each SRA sound can have it's own volume. Also, there is a master volume to control them all at the same time. These two settings work together.
