@@ -10,7 +10,7 @@ On the SRA menu, scroll down to the documentation section and you'll find a link
 ```
 The entire name of the device between the brackets, [ ], is what you want to use.
 # Changing all sounds to the same device
-If you want to change all the SRA sounds to go to the same device, then use this setting. You can either map it to the name or the number. Note: Windows can change the number if another sound device is added, but not usually the name.
+If you want to change all the SRA sounds to go to the same device, then use this setting. If there's a # in front of "sound-device", remove it. You can either map it to the name or the number. Note: Windows can change the number if another sound device is added, but not usually the name.
 ```
 sound-device = Headphones (Rift Audio)
 or
