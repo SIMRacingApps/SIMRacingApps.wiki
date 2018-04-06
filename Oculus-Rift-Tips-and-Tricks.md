@@ -1,5 +1,9 @@
 # Getting SRA sounds to the Rift's headphones
-In the SRA settings, change the sound device to the Rift. NOTE: The default settings will have a # sign in front of it. That needs to be removed. Make the line look just like this.
+In the SRA settings, change the sound device to the Rift. The default settings will have a # sign in front of it. That needs to be removed. Look for the line that looks like this.
+```
+#sound-device =
+```
+Make the line look just like this.
 ```
 sound-device = Headphones (Rift Audio)
 ```
