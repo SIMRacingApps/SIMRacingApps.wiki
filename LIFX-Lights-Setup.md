@@ -5,9 +5,12 @@ LIFX Lights can be purchased from http://lifx.com or on http://amazon.com. I hav
 # Cloud Setup
 Each light must be configured using their app to connect it to your WiFi. Once you have the light controllable from their app, then go into the settings for the light(s) you want to use in SIMRacingApps and if they are not already in the cloud, select "add them to the cloud". 
 
-Once doing that, change the group assigned to them depending on the SRA plugin you are going to use them with.
+Once doing that, change the group assigned to them depending on the SRA plugin you are going to use them with. This way a plugin can control more than one light.
 
 1. For the LIFX-Flags plugin use the group "SRA-flags".
+1. TBD
+
+NOTE: These group names are case sensitive. So type them in exactly like you see here.
 
 # SRA Setup
 The following entries must be setup in your settings.
