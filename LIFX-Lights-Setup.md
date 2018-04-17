@@ -21,6 +21,5 @@ To obtain a token:
 1. Then click on your name in the upper right corner of the screen and select "settings".
 1. Click on "Generate a new Token" and give it the name "SIMRacingApps" and click "Generate".
 1. Copy the token it generates and paste it in the SIMRacingApps settings where is says YourToken
-
-Restart the SRA Server.
+1. Save your settings and restart the SRA Server.
 
