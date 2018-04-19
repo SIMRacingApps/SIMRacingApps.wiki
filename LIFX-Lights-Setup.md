@@ -21,8 +21,26 @@ LIFX-flags-brightness = 1.0
 ```
 To obtain a token:
 1. Go to https://cloud.lifx.com and login to your account.
-1. Then click on your name in the upper right corner of the screen and select "settings".
+1. Click on your name/email in the upper right corner of the screen and select "settings".
 1. Click on "Generate a new Token" and give it the name "SIMRacingApps" and click "Generate".
 1. Copy the token it generates and paste it in the SIMRacingApps settings where is says YourToken
 1. Save your settings and restart the SRA Server.
 
+# Optional Settings and Their Default Values
+```
+LIFX-flags-testmode = N
+
+# Documentation for these URLs can be found at https://api.developer.lifx.com/docs
+# {BRIGHTNESS} is replace in the code by the value of "LIFX-flags-brightness" in your settings
+# Take care to make sure the URL is encoded. Meaning special characters are replace with their hex values
+# For example a space is represented by %20
+
+LIFX-api-flags-initialize = POST https://api.lifx.com/v1/lights/group:SRA-flags/effects/pulse?color=yellow%20brightness:0&from_color=yellow%20brightness:{BRIGHTNESS}&period=0.5&cycles=3&power_on=true
+LIFX-api-flags-off = PUT https://api.lifx.com/v1/lights/group:SRA-flags/state?power=on&color=white&brightness=0&duration=0
+LIFX-api-flags-yellow-blinking = POST https://api.lifx.com/v1/lights/group:SRA-flags/effects/pulse?color=yellow%20brightness:0&from_color=yellow%20brightness:{BRIGHTNESS}&period=1.25&cycles=9999&power_on=true
+LIFX-api-flags-yellow = PUT https://api.lifx.com/v1/lights/group:SRA-flags/state?power=on&color=yellow&brightness={BRIGHTNESS}&duration=0
+LIFX-api-flags-blue = PUT https://api.lifx.com/v1/lights/group:SRA-flags/state?power=on&color=blue&brightness={BRIGHTNESS}&duration=0
+LIFX-api-flags-green = PUT https://api.lifx.com/v1/lights/group:SRA-flags/state?power=on&color=green&brightness={BRIGHTNESS}&duration=0
+LIFX-api-flags-white = PUT https://api.lifx.com/v1/lights/group:SRA-flags/state?power=on&color=white&brightness={BRIGHTNESS}&duration=0
+LIFX-api-flags-red = PUT https://api.lifx.com/v1/lights/group:SRA-flags/state?power=on&color=red&brightness={BRIGHTNESS}&duration=0
+```
