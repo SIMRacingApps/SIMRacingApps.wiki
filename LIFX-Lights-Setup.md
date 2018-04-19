@@ -17,7 +17,6 @@ The following entries must be setup in your settings.
 ```
 LIFX-Flags = Y
 LIFX-token = YourToken
-LIFX-flags-brightness = 1.0
 ```
 To obtain a token:
 1. Go to https://cloud.lifx.com and login to your account.
@@ -28,6 +27,8 @@ To obtain a token:
 
 # Optional Settings and Their Default Values
 ```
+LIFX-flags-brightness = 1.0
+LIFX-flags-yellow-blink-seconds = 30
 LIFX-flags-testmode = N
 
 # Documentation for these URLs can be found at https://api.developer.lifx.com/docs
