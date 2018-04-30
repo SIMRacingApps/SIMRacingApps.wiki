@@ -1,7 +1,8 @@
-Although I have good intentions of keeping up to date with all the SIMs that I could be supporting one day, I know that day will come where I cannot keep up. That's where you, the community, will have to pitch in and help out me and all the othe users. So, here are the steps to create or update a car's profile and make it available for others as well as yourself.
+Although I have good intentions of keeping up to date with all the SIMs that I could be supporting one day, I know that day will come where I cannot keep up. That's where you, the community, will have to pitch in and help out me and all the other users. So, here are the steps to create or update a car's profile and make it available for others as well as yourself.
 
 # Base Profile or Existing Profile
-The base profile is what SIMRacingApps will load first. Then the SIM's profile will be merged with the base, replacing the entries that match. This means to create a new profile for the SIM, you only have to have entries that are different. The base profile can be found at https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Car.json. Each SIM Specific Car's profile can be found at the following based on the SIM.
+The base profile is what SIMRacingApps will load first. Then the SIM's profile will be merged with the base, replacing the entries that match. This means to create a new profile for the SIM, you only have to have entries that are different from the base. The profiles can be found at the following links.
+1. BASE = https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Car.json. 
 1. iRacing = https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing/tree/master/src/com/SIMRacingApps/SIMPlugins/iRacing/Cars
 
 # Create SIM specific folder
@@ -17,7 +18,7 @@ Documents/SIMRacingApps/com/SIMRacingApps/SIMPlugins/iRacing/Cars
 ```
 
 # Create Car's Profile
-Copy either the base profile or an existing profile to "Cars" folder you just created. Name it according to how the SIM names the car. Leave the .json extension on the file. For example, vwbeetlegrc.json.
+Copy either the base profile or an existing profile to "Cars" folder you just created. Name it according to how the SIM names the car. Leave the .json extension on the file. For example, vwbeetlegrc.json. To find out how the SIM names the car, look at the SIMRacingApps server log after loading that car into the SIM.
 
 # Modify the settings
 All of the gauges are defined in this file. Here is an example of the WaterTemp.
