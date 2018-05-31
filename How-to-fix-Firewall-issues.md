@@ -4,7 +4,7 @@ First, if you are running the Window's Firewall, then this is the prompt I'm ref
 There are other Firewall products out there, like McAfee and Norton. I cannot provide any support for these products, but configuring them should be similar.
 [[images/Screen Shot 03-14-17 at 12.29 PM.PNG]]
 
-What clicking "allow" actually did is added an entry to the Window's Firewall Allowed apps and feature list for "Java(TM) Platform SE binary". If you have updated Java, there may be more than one entry. Here is a screen shot after selecting it and clicking on the "Details" button so you can see what version it refers to.
+What clicking "allow" actually does is add an entry to the Window's Firewall Allowed apps and feature list for "Java(TM) Platform SE binary". If you have updated Java, there may be more than one entry. Here is a screen shot after selecting it and clicking on the "Details" button so you can see what version it refers to.
 [[images/Screen Shot 03-14-17 at 07.24 PM.PNG]]
 
 The left check mark needs to be checked. That enables the rule. Uncheck it to disable the rule.
