@@ -1,6 +1,7 @@
 When SIMRacingAppsServer starts up the very first time (or anytime you update Java), your Firewall may prompt you to "allow" the program to run. It's important to select "allow". But, if you didn't answer that question correctly, then connecting to the server from various devices will fail. Here's what to look for and how to correct it.
 
 First, if you are running the Window's Firewall, then this is the prompt I'm referring to.
+There are other Firewall products out there, like McAfee and Norton. I cannot provide any support for these products, but configuring them should be similar.
 [[images/Screen Shot 03-14-17 at 12.29 PM.PNG]]
 
 What clicking "allow" actually did is added an entry to the Window's Firewall Allowed apps and feature list for "Java(TM) Platform SE binary". If you have updated Java, there may be more than one entry. Here is a screen shot after selecting it and clicking on the "Details" button so you can see what version it refers to.
@@ -14,8 +15,6 @@ But what if your network at your home was setup as "public"? Here's how you tell
 [[images/Screen Shot 03-14-17 at 12.55 PM.PNG]]
 
 If you want to change your home network from "public" to "private" I can only refer you to the videos on this page, https://tinkertry.com/how-to-change-windows-10-network-type-from-public-to-private. I cannot provide any support beyond this, sorry. Please Google around to find a solution that works for you.
-
-There are other Firewall products out there, like McAfee and Norton. I cannot provide any support for these products as well, but configuring them should be similar.
 
 
 
