@@ -1,4 +1,4 @@
-If viewing your log from the main menu doesn't help you find your problem, then you can send the logs to us with a message the describes the problem you are having.
+If viewing your log from the main menu doesn't help you find your problem, then you can send the logs to us with a message that describes the problem you are having.
 
 Your log files can be found in the **"Documents\SIMRacingApps\logs"** folder on the same computer as the server. There you will find 3 files named.
 ```
