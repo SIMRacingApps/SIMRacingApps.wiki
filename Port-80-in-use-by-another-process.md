@@ -17,6 +17,6 @@ If you are starting Electron manually (such as from another device), you will ne
 1. Now when running Electron, use the shortcut. You can move the shortcut to where ever you want, such as, your desktop.
 
 ## As of release 1.6
-This version added additional ports to try before giving the error message. First it will try port 80 (or what your settings "port" is set to), then it will try 8080, then 5555. If all of these ports are in use (highly unlikely), then the server will not start up. Take note of the port it found in the title of the server's window pane. 
+This version added additional ports to try before giving the error message. First it will try port 80 (or what your settings "port" is set to), then it will try 8080, then 5555. If all of these ports are in use (highly unlikely), then the server will not start up. If something other than port 80 was chosen, take note of the port it found in the title of the server's window pane. 
 
 If you experience it choosing a different port than before, then you must have some other software interfering with it. Sometimes it interferes and other times not. You can mitigate this problem by choosing a port that will always be available and putting that port in the settings "port" variable.
