@@ -108,3 +108,23 @@ And that's it. If you have VA setup correctly you should be able to say "Laps To
       Time Remaining: Say the time remaining in the race
       You are Welcome: Send a chat to the car ahead of you to say You're Welcome (Aliases: You're Welcome)
 ```
+
+# Commands as of 1.7 BETA
+```
+      Laps Led
+      Increment Right Front
+      Decrement Right Front
+      Increment Right Rear
+      Decrement Right Rear
+      Increment Right Sides
+      Decrement Right Sides
+      Increment Left Front
+      Decrement Left Front
+      Increment Left Rear
+      Decrement Left Rear
+      Increment Left Sides
+      Decrement Left Sides
+      Increment All Tires
+      Decrement All Tires
+      What's the weather
+```
