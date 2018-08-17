@@ -46,7 +46,7 @@ And that's it. If you have VA setup correctly you should be able to say "Laps To
 # Commands as of 1.6
 ```
       Add Fuel: Tops off the Fuel on the next pit
-      Add Splash Of Fuel: Add just enough fuel to finish the race
+      Add Splash Of Fuel: Add just enough fuel to finish the race (Aliases: Add Splash)
       Ahead: Say who is ahead of you and how far.
       Ahead Class: Say who is ahead of you and far in your class.
       Ahead: Say who is ahead of you and how far.
@@ -66,21 +66,20 @@ And that's it. If you have VA setup correctly you should be able to say "Laps To
       Camera TV One: Changes the camera to the TV1
       Camera TV Three: Changes the camera to the TV3
       Camera TV Two: Changes the camera to the TV2
-      Change Four Tires: Changes All 4 tires at next pit stop
-      Change Left Sides: Change Left Side Tires Only at the next pit stop
-      Change Right Sides: Change Right Side Tires Only
-      Change Tearoff: Sends commands to change tearooff at pit or immediately (Alt-T)
-      Fast Foward: Tells Replay to Fast Forward
+      Change Four Tires: Changes All 4 tires at next pit stop (Aliases: All Tires, Change All Tires, Four Tires)
+      Change Left Sides: Change Left Side Tires Only at the next pit stop (Aliases: Change Lefts, Left Sides)
+      Change Right Sides: Change Right Side Tires Only (Aliases: Changes Rights, Right Sides, Two Tires)
+      Fast Foward: Tells Replay to Fast Forward (Aliases: Forward)
       Fast Repair: Turns On Fast Repair Flag
-      Fuel Level: Say your fuel level and how much you need to finish.
+      Fuel Level: Say your fuel level and how much you need to finish. (Aliases: Fuel)
       Full Service: Change all 4 tires and top off with fuel and tearoff
       Hide All: Hide All Apps
       Incidents: Say how many incidents you have
       Lap Time: Say what your last lap time was
-      Laps In Tank: Say how many laps you can go on fuel
+      Laps In Tank: Say how many laps you can go on fuel (Aliases: Fuel Laps, Laps Until Pit)
       Laps To Go: Say how many laps to go for the leader
-      Leader: Say who the leader is and how far ahead they are
-      Leader: Say who the leader is and how far ahead they are
+      Leader: Say who the leader is and how far ahead you are
+      Leader Class: Say who the leader of your class is and how far ahead you are
       Next Lap: Tell Replay to goto next lap
       No Fast Repair: Turns Off Fast Repair Flag
       No Fuel: Do not take any fuel on next pit
@@ -88,15 +87,15 @@ And that's it. If you have VA setup correctly you should be able to say "Laps To
       No Tires: Do not take any tires on next pit
       Pass Left: Send a chat to the car behind you to pass left
       Pass Right: Send a chat to the car behind you to pass right
-      Pause: Tells replay to pause
-      Pitting In: Send a chat to everyone that you're pitting
-      Pitting In: Send a chat to everyone that you're pitting
+      Pause: Tells replay to pause (Aliases: Stop)
+      Pitting In: Send a chat to everyone that you're pitting (Aliases: Pitting)
+      Pitting Out: Send a chat to everyone that you're leaving pit road (Aliases: Exiting)
       Play: Tells replay to play
       Previous Lap: Tells replay to goto previous lap
-      Remove Tearoff: Remove windshield tearoff on next pit
-      Rewind: Tells replay to rewind
+      Remove Tearoff: Remove windshield tearoff on next pit or immediately ALT-T (Aliases: Change Windshield Tearoff, Change Tearoff, Tearoff)
+      Rewind: Tells replay to rewind (Aliases: Reverse)
       Show All: Show All Apps
-      Slowmotion: Tells replay to play in slowmotion
+      Slowmotion: Tells replay to play in slowmotion (Aliases: Slow, Slow Down, Slower)
       Pitting In: Send a chat to everyone that you're pitting
       Start Flags: Watch for flags and tell what they are
       Start Gear Announcement: Say each gear as you change to it.
@@ -107,5 +106,5 @@ And that's it. If you have VA setup correctly you should be able to say "Laps To
       Stop Spotter: Stop the Spotter tasks
       Thanks: Send a chat to the car behind you to say thanks
       Time Remaining: Say the time remaining in the race
-      You are Welcome: Send a chat to the car ahead of you to say You're Welcome
+      You are Welcome: Send a chat to the car ahead of you to say You're Welcome (Aliases: You're Welcome)
 ```
