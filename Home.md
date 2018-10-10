@@ -22,6 +22,9 @@ Performance issues, studdering, etc can be a multitude of things. Maybe you don'
 
 One thing that has helped a lot of people, is updating Java to 64 Bit. Go to, https://github.com/SIMRacingApps/SIMRacingApps/wiki/Java-64-Bit-Installation, to learn how to tell if that will help you.
 
+## How to customize. Where are the settings?
+To customize SIMRacingApps take a look at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Settings.
+
 ## How to overlay Apps on the SIM's screen
 
 To be able to see the Apps on top of the SIM's screen, you must configure the SIM to run in Windowed mode
@@ -53,9 +56,6 @@ When you run the SIMRacingAppsServer....exe for the first time or you have updat
 
 ## Browser Cannot Connect
 Troubleshooting steps can be found at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Browser-Cannot-Connect.
-
-## How to customize. Where are the settings?
-To customize SIMRacingApps take a look at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Settings.
 
 ## Port is in use
 The most common error for the Server not working is Port 80 is in use. Go to https://github.com/SIMRacingApps/SIMRacingApps/wiki/Port-80-in-use-by-another-process to resolve that issue. 
