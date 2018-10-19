@@ -39,8 +39,8 @@ These steps assume you are using Microsoft's Edge browser. Others will be simila
 1. Go to http://downloads.simracingapps.com
 1. Click on the file SIMRacingAppsServer...exe to download it.
 1. When prompted for "run, save, cancel", select "save". This should put it in your downloads folder. If you want to save it somewhere else, click the up arrow beside the "save" button and change where to save it.
-1. Once file has been downloaded you will see options to "run, open folder, view downloads". Click on "Open folder".
-1. Note this folder is where you will find it later. You can optionally (recomended) drag the file to your desktop as well.
+1. Once the file has been downloaded you will see options to "run, open folder, view downloads". Click on "Open folder".
+1. Note this folder is where you will find it later. You can optionally (recommended) drag the file to your desktop as well.
 
 ## Anti-Virus or Windows Defender protected your PC
 
