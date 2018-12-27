@@ -17,10 +17,11 @@ The server will use around 300-500MB on same computer that the SIM is running. I
 
 Electron will create a client process for each App/Widget you have running. How much memory they take, depends on how big they are and how many objects are in it. A small one will take around 15MB, where one that is full screen will use around 200MB. The sum of all the Electron processes determines how much memory you need to reserve for them in iRacing. Electron does not use the GPU. Needless to say, if you are barely getting iRacing to run on your computer, these processes will struggle to run. I run about 20 widgets and they use around 1GB of memory and about 10% of the CPU.
 
-# Performance issues, 64 Bit Java
-Performance issues, studdering, etc can be a multitude of things. Maybe you don't have enough memory, or your memory settings in iRacing need tweaking, or your CPU is not powerful enough. See the System Requirements above to see how to calculate all of that.
+# Installing Java.
+The server utilizes the Java run-time (Not the Java Browser Plugin). It can be installed from http://java.com. These days, this should install the 64 bit version of Java. If not, there can be performance issues. Go to, https://github.com/SIMRacingApps/SIMRacingApps/wiki/Java-64-Bit-Installation, to learn how to tell if you have the 64 bit version and how to install it.
 
-One thing that has helped a lot of people, is updating Java to 64 Bit. Go to, https://github.com/SIMRacingApps/SIMRacingApps/wiki/Java-64-Bit-Installation, to learn how to tell if that will help you.
+# Performance Issues
+Maybe you don't have enough memory, or your memory settings in iRacing need tweaking, or your CPU is not powerful enough. See the System Requirements above to see how to calculate all of that. I've found it's best to be running the 64 bit version of Java and in iRacing back off on the 2 memory sliders about 10% so iRacing will not take up all of your system resources.
 
 ## How to customize. Where are the settings?
 To customize SIMRacingApps take a look at https://github.com/SIMRacingApps/SIMRacingApps/wiki/Settings.
