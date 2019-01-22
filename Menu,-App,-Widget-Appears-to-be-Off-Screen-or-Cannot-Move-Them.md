@@ -25,7 +25,11 @@ To be able to move an App/Widget that you cannot see, you must first make it the
 # I Can See the App/Widget, but cannot move it.
 The Electron Apps and Widgets do not have a border of title bar to grab a hold of. But they are still there. Just simply point in the area where they would be with your mouse and drag them. This can be tricky if you have made the App/Widget transparent. In that case, simply uncheck the Transparent Option, move it, the check it again.
 
-# Create a New Configuration
+# Find the Widget's Configuration and Modify/Delete it
+Make sure the server is not running when you do this.
+The configuration data is stored in the folder "Documents/SIMRacingApps/storage/{CONFIGURATION}/{WIDGET}". Unless you have created a new configuration, then the CONFIGURATION name is "default". Find the file that has the widget's name and use notepad to edit it, it is in JSON format. Or you can delete it and when you restart SRA, it will recreate the file once you launch the widget again.
+
+# Create a Whole New Configuration
 If you find the above instructions do not work for you, possibly creating a new configuration will do the job. Simply type in a name for the configuration and click the "Create" button. You will have to setup all your Apps/Widget again. 
 
 NOTE: You can have as many configurations as you want.
