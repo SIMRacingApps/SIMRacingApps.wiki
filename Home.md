@@ -53,6 +53,14 @@ After downloading a new version of the server and you are running it for the fir
 1. If you don't see the "Run Anyway" button, click the link called "More Info".
 1. Click the "Run Anyway" button
 
+## CMD Black box appears, then disappears and Server does not start
+I this case the error message needs to be captured so the problem can be diagnosed. Follow these steps to keep the window open.
+
+1. From the Window's Start Menu, find "Command Prompt" and run it. This should open a CMD window.
+1. cd downloads
+1. execute the downloaded server. The version is specific.
+   1. Example: _C:\Users\jfgil\Downloads>_ SIMRacingAppsServer_1.8_Build_2019.01.26-signed.exe
+ 
 ## Windows Firewall is asking me to allow
 
 When you run the SIMRacingAppsServer....exe for the first time or you have updated Java, Windows Firewall (or competitor) will ask you to "Allow access" or "Cancel" the server from running on your network. You must select "Allow". See, https://github.com/SIMRacingApps/SIMRacingApps/wiki/How-to-fix-Firewall-issues, for more information if you are having trouble connecting to the server.
