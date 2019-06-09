@@ -17,5 +17,7 @@ Once you start Oculus 2.0 and the "dash" start SRA Server and your preferred app
 
 In the experimental panel in the settings, there is an option to activate and then, press A + grip to grap individual window. Place your app in your preferred position and pin it. 
 
-Then in a separate window start iRacing, once loaded your app should appear in your preferred position. I am not sure how well this works with the iRacing Beta UI as I don’t use it. But, I would imagine that since SRA is pinned it would operate the same. It will take some time to get use to adjusting the app before each start because once iRacing launches your stuck, so ensure you get it as straight as possible before each launch
+Then in a separate window start iRacing, once loaded your app should appear in your preferred position. I am not sure how well this works with the iRacing Beta UI as I don’t use it. But, I would imagine that since SRA is pinned it would operate the same. It will take some time to get use to adjusting the app before each start because once iRacing launches your stuck, so ensure you get it as straight as possible before each launch.
+
+Here is a link to a site with more detail. http://www.micha.name/blog/2018/10/15/oculus-rift-core-2-0-v1-31-and-desktop-panel-pull-out-aka-pinning-windows
 
