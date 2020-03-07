@@ -128,3 +128,8 @@ And that's it. If you have VA setup correctly you should be able to say "Laps To
       Decrement All Tires
       What's the weather
 ```
+
+# Commands as of 2020.03.07 version
+```
+      Laps Since Pitting (Laps This Sting)
+```
