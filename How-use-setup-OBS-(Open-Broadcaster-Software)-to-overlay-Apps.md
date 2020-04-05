@@ -2,7 +2,9 @@ When using [OBS](https://obsproject.com), any App overlaid on top of your SIM wi
 
 NOTE: These instructions are for the "Classic" version, but equally apply to the "Studio Version with Browser Source".
 
-Here is a link to a video made by Johnathon Caddell on how to setup OBS and SIMRacingApps, https://www.youtube.com/watch?v=pg-WGvkq_sY&feature=youtu.be. SRA is covered from 13:00 - 23:00.
+Here is a link to a couple of videos on how to setup OBS and SIMRacingApps.
+ * https://www.youtube.com/watch?v=pg-WGvkq_sY&feature=youtu.be. SRA is covered from 13:00 - 23:00.
+ * https://youtu.be/pg-WGvkq_sY. SRA is covered from 14:00.
 
 In the OBS Software, select the scene in the "Scenes" section, then in the "Sources" section, right click and select "Add -> CLR Browser" (BrowserSource).
 
