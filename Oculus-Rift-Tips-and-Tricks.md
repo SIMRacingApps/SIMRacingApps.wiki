@@ -11,7 +11,7 @@ Remember to restart the SIMRacingAppsServer after saving your changes.
 
 For more details on managing sound device see https://github.com/SIMRacingApps/SIMRacingApps/wiki/Sound-Devices
 
-# Using the 2.0 BETA from Oculus to overlay SIMRacingApps.
+# Overlay SIMRacingApps.
 
 Once you start Oculus 2.0 and the "dash" start SRA Server and your preferred app. 
 
@@ -21,3 +21,6 @@ Then in a separate window start iRacing, once loaded your app should appear in y
 
 Here is a link to a site with more detail. http://www.micha.name/blog/2018/10/15/oculus-rift-core-2-0-v1-31-and-desktop-panel-pull-out-aka-pinning-windows
 
+***Note: One of the updates to the rift has broken this and you get a yellow triangle. One user, David Hall, reported a workaround as***
+
+I have two monitors and arrange all my widgets in the upper right corner of my non iRacing monitor, and float that entire desktop below my windshield and to the left.
