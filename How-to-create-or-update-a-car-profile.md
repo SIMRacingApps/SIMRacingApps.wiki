@@ -1,5 +1,10 @@
 Although I have good intentions of keeping up to date with all the SIMs that I could be supporting one day, I know that day will come where I cannot keep up. That's where you, the community, will have to pitch in and help out me and all the other users. So, here are the steps to create or update a car's profile and make it available for others as well as yourself.
 
+# Disclaimer
+If you download and modify an existing profile, be forewarned that it will always be used instead of the one that comes with the software. Therefore, you will have to follow the release notes and apply the same changes to your copy.
+
+Also, these files are in the JSON format. It is very picky. It is easy to get the syntax of JSON wrong. One missing quote or comma can render it unusable and it will create errors. I suggest you validate your changes at https://jsonlint.com. Paste the contents of the file and select "Validate JSON". It will let you know where the problems are.
+
 # Base Profile or Existing Profile
 The base profile is what SIMRacingApps will load first. Then the SIM's profile will be merged with the base, replacing the entries that match. This means to create a new profile for the SIM, you only have to have entries that are different from the base. The profiles can be found at the following links.
 1. BASE = https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Car.json. 
@@ -47,6 +52,24 @@ All of the gauges are defined in this file. Here is an example of the WaterTemp.
                     "WARNING":  {"Start": 240.0, "End": 266.0}
                 }
             }
+        },
+        "OilTemp": {
+            "default": {
+                "Name":              "OIL",
+                "TypeName":          "TEMP",
+                "UOM":               "F",
+                "imperial":          "F",
+                "metric":            "C",
+                "Minimum":           100.0,
+                "Maximum":           300.0,
+                "MajorIncrement":    20.0,
+                "MinorIncrement":    10.0,
+                "StateAscending":    true,
+                "States": {
+                    "WARNING":  {"Start": 266.0, "End": 280.0},
+                    "CRITICAL": {"Start": 280.0, "End": 99999.0}
+                }
+            }
         }
     }
 }
@@ -65,9 +88,6 @@ All of the gauges are defined in this file. Here is an example of the WaterTemp.
 1. MinorIncrement: How often to show the minor(shorter) marks on the gauge.
 1. StateAscending: true if goes from WARNING state to CRITICAL state by increasing valuse. false if decreasing.
 1. States: A list of "Start" and "End" pairs of that gauges will use to show different colors or blinking. "Start" is inclusive and "End" is exclusive. Different gauges have different states that you must define. Sometimes, the SIM can provide these values and will overwrite yours.
-
-# JSON Validation
-It is easy to get the syntax of JSON wrong. I use, https://jsonlint.com, and paste the contents of the file and select "Validate JSON". It will let you know where the problems are.
 
 # Testing
 To test the profile the SIMRacingApps server must be restarted after each change. Load up the gauges and get in the car and test them. Try to force the gauges into each of their states, such as overheating.
