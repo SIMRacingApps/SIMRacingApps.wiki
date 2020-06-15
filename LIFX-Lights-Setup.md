@@ -1,4 +1,4 @@
-**NOTE: This will not be available until version 1.7 of the SIMRacingApps Server**.
+**NOTE: This requires version 1.7 or greater of the SIMRacingApps Server**.
 
 LIFX Lights can be purchased from http://lifx.com or on http://amazon.com. I have no affiliation with them and these links do not provide me with any revenue. The unit that I tested with is [here](https://www.amazon.com/LIFX-Adjustable-Multicolor-Dimmable-Assistant/dp/B01KY02MS8/ref=mp_s_a_1_3?ie=UTF8&qid=1536892765&sr=8-3&pi=AC_SX236_SY340_QL65&keywords=lifx+bulb&dpPl=1&dpID=31EoMJhC2bL&ref=plSrch), but others that function like it should work as long as the Lifx API is the same.
 
