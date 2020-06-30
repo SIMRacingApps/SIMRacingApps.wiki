@@ -53,3 +53,4 @@ windowedMaximized=0            ;1=Window is maximized in windowed mode, 0=not ma
 deviceIdx=1                    ;make this one of the 3 monitors where iRacing will run
 
 ```
+There have been some cases reported where in this mode the monitors that iRacing is using do not seem to line up from left to right. When evaluating the exact pixel positioning, the YPos is not the same on the 3 monitors (B,C,D). I resorted to modifying the coordinates in the registry to get them to line up. If you feel you need to do this, please Google on how to do it for you particular video driver.
