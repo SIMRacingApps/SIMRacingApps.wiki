@@ -10,7 +10,7 @@ _**Note: Only edit this file when iRacing is not running. Otherwise, when it exi
 fullScreen=0                   ;0=windowed mode, 1=full screen mode (other variables are not used in full screen mode)
 border=0                       ;0=no borders or header, 1=header visible.
 reduceFramerateWhenFocusLost=0 ;Set to zero so iRacing will not slow down while clicking an App
-windowedMaximized=1            ;if borders are off, this is the only way to get to maximize.
+windowedMaximized=1            ;1=Window is maximized in windowed mode, 0=not maximized
 windowedAlignment=0            ; windowed mode alignment: 0 - none, 1 - center, 2 - top left
 windowedXPos=0                 ;locate the window on the display you want it maximized on.
 windowedYPos=0                 ;locate the window on the display you want it maximized on.
@@ -47,7 +47,9 @@ B C D
 ```
 "A" is set as my main monitor. That means I have to set my X,Y as.
 ```
-windowedXPos=-1920                      	; Window top left corner in windowed mode
-windowedYPos=1080                       	; Window top left corner in windowed mode
+windowedXPos=-1920             ;Window top left corner in windowed mode
+windowedYPos=1080              ;Window top left corner in windowed mode
+windowedMaximized=0            ;1=Window is maximized in windowed mode, 0=not maximized
+deviceIdx=1                    ;make this one of the 3 monitors where iRacing will run
 
 ```
