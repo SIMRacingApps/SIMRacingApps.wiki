@@ -10,7 +10,7 @@ A .SRA file is a file that has either a fix, or a new feature in it. It can be s
 
 # How to install a .SRA File
 
-1. First start SIMRacingApps.
+1. First start SIMRacingApps Server.
 1. From the main menu scroll all the way to the bottom.
 1. Click the "Choose File" button.
 1. Find the .SRA file you want to install. (Clue: check your "Downloads" folder)
