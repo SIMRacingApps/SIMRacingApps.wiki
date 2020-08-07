@@ -68,3 +68,30 @@ The args is a list of all the options and their values separated with ampersands
 ```
 Note, as this is the last variable in the file, it does not need a trailing comma on the end.
 
+## Faster Compteur
+
+You can take any listing.json file found in the source code and copy it the favorites folder. Just be sure to give it a different name. 
+The source for the widgets can be found here, https://github.com/SIMRacingApps/SIMRacingAppsWebContent/tree/master/widgets. I added the &INTERVAL=16 to the args to make it go faster.
+
+```
+{
+"name": ["Compteur 16ns","CompteurF1 16ms"],
+"description": ["Display various driver inputs",
+                "Display various driver inputs, F1 version"
+],
+"description-de": ["Zeigt Fahrereingaben an",
+                   "Zeigt Fahrereingaben an, F1-Version"
+],
+"description-es": ["Display various driver inputs",
+                "Display various driver inputs, F1 version"
+],
+"url": "apps/WidgetLoader?widget=Compteur&",
+"doc": "JavaScriptDoc/sra-compteur.html",
+"icon": ["widgets/Compteur/icon.png","widgets/Compteur/iconF1.png"],
+"width": 480,
+"height": 480,
+"args": ["SHOWF1COMPTEUR=false&INTERVAL=16",
+         "SHOWF1COMPTEUR=true&INTERVAL=16"
+]
+}
+```
