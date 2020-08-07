@@ -27,7 +27,7 @@ The .json file contains the information to name the favorite, and what options y
 "icon": "favorites/MyFuelTank-icon.png",
 "width": 360,
 "height": 480,
-"args": "PitCommandsSIMController=N&LAPSTOAVERAGE=0&ALTLAPSTOAVERAGE=2&SHOWLAPSTOAVERAGE=Y&SHOWALTLAPSTOAVERAGE=Y&SHOWTABLE=Y&SHOWTOGOLAPS=Y&SHOWINTANKLAPS=Y&SHOWPERTANKLAPS=Y&SHOWTOFINISH=Y&SHOWINTANK=Y&SHOWNEEDED=Y&SHOWADDING=Y&SHOWPITSTOPS=Y"
+"args": "PitCommandsSIMController=N&LAPSTOAVERAGE=0&ALTLAPSTOAVERAGE=2&SHOWLAPSTOAVERAGE=Y&SHOWALTLAPSTOAVERAGE=Y&SHOWTABLE=Y&SHOWTOGOLAPS=Y&SHOWINTANKLAPS=Y&SHOWPERTANKLAPS=Y&SHOWTOFINISH=Y&SHOWINTANK=Y&SHOWNEEDED=Y&SHOWADDING=Y&SHOWPITSTOPS=Y&INTERVAL=100"
 }
 ```
 Be careful with the format of this file or it will not load. If it doesn't, look at this page to help you diagnose what's wrong, https://github.com/SIMRacingApps/SIMRacingApps/wiki/How-to-validate-a-JSON-file-format.
@@ -64,7 +64,7 @@ I apologize in advance that I have not made these numbers easier to get. I do no
 ## args
 The args is a list of all the options and their values separated with ampersands(&). In the sample file, I listed out all of the arguments for the FuelTank widget that was known at the time I created it. Please refer to the help for the standard widget for the most current options available. Here is the sample file's value:
 ```
-"args": "PitCommandsSIMController=N&LAPSTOAVERAGE=0&ALTLAPSTOAVERAGE=2&SHOWLAPSTOAVERAGE=Y&SHOWALTLAPSTOAVERAGE=Y&SHOWTABLE=Y&SHOWTOGOLAPS=Y&SHOWINTANKLAPS=Y&SHOWPERTANKLAPS=Y&SHOWTOFINISH=Y&SHOWINTANK=Y&SHOWNEEDED=Y&SHOWADDING=Y&SHOWPITSTOPS=Y"
+"args": "PitCommandsSIMController=N&LAPSTOAVERAGE=0&ALTLAPSTOAVERAGE=2&SHOWLAPSTOAVERAGE=Y&SHOWALTLAPSTOAVERAGE=Y&SHOWTABLE=Y&SHOWTOGOLAPS=Y&SHOWINTANKLAPS=Y&SHOWPERTANKLAPS=Y&SHOWTOFINISH=Y&SHOWINTANK=Y&SHOWNEEDED=Y&SHOWADDING=Y&SHOWPITSTOPS=Y&INTERVAL=100"
 ```
 Note, as this is the last variable in the file, it does not need a trailing comma on the end.
 
