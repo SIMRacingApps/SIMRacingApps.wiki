@@ -12,6 +12,7 @@ pit-count-down-pattern = C:\\Program Files (x86)\\iRacing\\sound\\spcc\\Dale Jr 
 ## Point to your own wave files
 In the settings update one or more of these variables to the pathname of your wave file.
 ```
+pit-count-down-pattern = {pathname to your wave files}   ##NOTE: use %d where the number of seconds should go. See spotter packs for example.
 pit-count-down-too-far-back = {pathname to your wave file}
 pit-count-down-too-far-forward = {pathname to your wave file}
 pit-count-down-too-far-left = {pathname to your wave file}
