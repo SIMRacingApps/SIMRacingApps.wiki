@@ -13,7 +13,7 @@ I have posted my VA profile with every release at http://download.SIMRacingApps.
 1. For free, Voice Attach allows you to create a limited amount of commands. But, to enable the ability to import the SIMRacingApps profile, you must purchase it. It was only $10 as of March 2018.
 1. Start the Voice Attach software.
 1. Click the plus(+) sign or press Alt-I to import the profile.
-1. If all goes well, you should hear Voice Attack say "Starting Up" followed by the spotter commands.
+1. If all goes well, you should hear Voice Attack say "Starting Up" followed by the spotter commands. If not, click the Edit Profile button, then click the Options button, then the Profile Exec tab. Make sure the Execute a command each time this profile is loaded is checked and the command to run is "Startup".
 
 # Installation: Importing select commands into your own profile
 1. Download the SIMRacingApps Voice Attach Profile from http://download.SIMRacingApps.com and save it.
