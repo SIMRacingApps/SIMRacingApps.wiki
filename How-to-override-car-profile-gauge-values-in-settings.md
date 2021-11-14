@@ -1,3 +1,5 @@
+**Note: This is only available in version 1.18 and greater.**
+
 In the "settings.txt" file, the following variables can be added to override/add a new value for a specific car/gauge/track combination. This is very detailed and I will describe it as simple as I possibly can. Feel free to post questions in the Facebook group.
 ```
 {Car}-{Gauge}-{Track}{EngineState}-{Attribute} = {value}
