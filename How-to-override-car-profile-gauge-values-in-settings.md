@@ -43,7 +43,30 @@ Example with the track name:
 {car}-{track}-{Gear}-{PowerLevel}-...
 ```
 # Attribute:
-Attributes are the staple of the gauge. Each one has a default value found in the Cars.json file. Please refer to this help page for a list of attributes and what they do, http://simracingapps.com/docs/JavaDoc/com/SIMRacingApps/Gauge.html. Look for the methods that start with "get" and take the name from that. For example: getMinimum() would be referred to as the "Minimum" attribute.
+Attributes are the staple of the gauge. Each one has a default value found in the Cars.json file. Please refer to this help page for a list of attributes and what they do, http://simracingapps.com/docs/JavaDoc/com/SIMRacingApps/Gauge.html. Look for the methods that start with "get" and take the name from that. For example: getMinimum() would be referred to as the "Minimum" attribute. Here is a list of the supported attributes:
+* Name
+* TypeName
+* UOM
+* imperial
+* metric
+* StateAscending
+* Multiplier
+* Minimum
+* Maximum
+* MajorIncrement
+* MinorIncrement
+* CapacityMinimum
+* CapacityMaximum
+* CapacityIncrement
+* IsFixed
+* IsChangable
+* OnResetChange
+
+States have their own attributes as follows:
+* Start
+* End
+* Name
+* Value
 
 # StateName:
 States are defined with ranges with a start and end value. If the value is equal or greater than the start value and less than the end value, it is considered to be in that state. Not all gauges support every state. For a list of gauges and what states they support, go to here http://simracingapps.com/docs/JavaDoc/com/SIMRacingApps/Gauge.Type.html. Here is a list of supported state names.
