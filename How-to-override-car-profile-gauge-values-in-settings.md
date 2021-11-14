@@ -17,11 +17,26 @@ stockcars2_camaro2019-WaterTemp-default-States-CRITICAL-End = 9999.0
 The source code for the default values can be found here. These files are loaded in order and the second one overrides the first one.
 
 https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Car.json
-https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing/tree/master/src/com/SIMRacingApps/SIMPlugins/iRacing/Cars
 
 # Car:
+The car name is highly dependent on the SIM. For iRacing Cars look here https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing/tree/master/src/com/SIMRacingApps/SIMPlugins/iRacing/Cars. These files contain values that overrides the values found in the default Car.json file listed above. Use the name of the file without the .json extension.
+
 # Gauge:
+This is the name of the gauge you want to override. The names of the supported gauges can be found here http://simracingapps.com/docs/JavaDoc/com/SIMRacingApps/Gauge.Type.html.
+
 # Track:
+This is the name of the track that this setting refers to. This has 2 levels. First, the value of "default" applies to all tracks. Otherwise, you can specify the track that this setting applies to. I have not done a good job of keeping up with track specific changes. A list of the supported track names can be found here https://github.com/SIMRacingApps/SIMRacingAppsServer/tree/master/src/com/SIMRacingApps/Tracks. Look for the .json files and use the name without that extension. Note that some tracks have multiple configurations. When so, all layouts must be overridden for it to apply to all configurations.
+
 # EngineState:
+This is a complicated one. It refers to the state of the engine. Meaning, the combination of the gear you are in along with the power output level. For an example of how these are used to define different shift points, see the Williams FW31 here https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing/blob/master/src/com/SIMRacingApps/SIMPlugins/iRacing/Cars/williamsfw31.json. It uses these patterns.
+```
+-{Gear}
+-{Gear}-{PowerLevel}
+
+Example with the track name:
+
+{car}-{track}-{gear}-...
+{car}-{track}-{Gear}-{PowerLevel}-...
+```
 # Attribute:
 # StateName:
