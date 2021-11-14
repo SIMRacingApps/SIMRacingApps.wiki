@@ -2,8 +2,12 @@
 
 In the "settings.txt" file, the following variables can be added to override/add a new value for a specific car/gauge/track combination. This is very detailed and I will describe it as simple as I possibly can. Feel free to post questions in the Facebook group.
 ```
-{Car}-{Gauge}-{Track}{EngineState}-{Attribute} = {value}
-{Car}-{Gauge}-{Track}{EngineState}-States-{StateName}-{Attribute} = {value}
+{Car}-{Gauge}-{Track}-{Attribute} = {value}
+{Car}-{Gauge}-{Track}-{Gear}-{Attribute} = {value}
+{Car}-{Gauge}-{Track}-{Gear}-{PowerLevel}-{Attribute} = {value}
+{Car}-{Gauge}-{Track}-States-{StateName}-{Attribute} = {value}
+{Car}-{Gauge}-{Track}-{Gear}-States-{StateName}-{Attribute} = {value}
+{Car}-{Gauge}-{Track}-{Gear}-{PowerLevel}-States-{StateName}-{Attribute} = {value}
 ```
 In the default settings file, I have given these examples.
 
@@ -40,3 +44,14 @@ Example with the track name:
 ```
 # Attribute:
 # StateName:
+States are defined with ranges with a start and end value. If the value is equal or greater than the start value and less than the end value, it is considered to be in that state. Not all gauges support every state. For a list of gauges and what states they support, go to here http://simracingapps.com/docs/JavaDoc/com/SIMRacingApps/Gauge.Type.html. Here is a list of supported state names.
+* NORMAL
+* CRITICAL
+* WARNING
+* APPROACHINGLIMIT
+* LIMIT
+* OVERLIMIT
+* WAYOVERLIMIT
+* SHIFT
+* SHIFTLIGHTS
+* SHIFTBLINK
