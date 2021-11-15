@@ -22,9 +22,7 @@ stockcars2_camaro2019-WaterTemp-default-States-CRITICAL-Start = 276.0
 stockcars2_camaro2019-WaterTemp-default-States-CRITICAL-End = 9999.0
 ```
 
-The source code for the default values can be found here. These files are loaded in order and the second one overrides the first one.
-
-https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Car.json
+The source code for the default values can be found here https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Car.json.
 
 # Car:
 The car name is highly dependent on the SIM. For iRacing Cars look here https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing/tree/master/src/com/SIMRacingApps/SIMPlugins/iRacing/Cars. These files contain values that overrides the values found in the default Car.json file listed above. Use the name of the file without the .json extension.
