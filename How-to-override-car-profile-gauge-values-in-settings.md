@@ -1,6 +1,8 @@
 **Note: This is only available in version 1.18 and greater.**
 
-In the "settings.txt" file, the following variables can be added to override/add a new value for a specific car/gauge/track combination. This is very detailed and I will describe it as simple as I possibly can. Feel free to post questions in the Facebook group.
+In the "settings.txt" file, the following variables can be added to override/add a new value for a specific car/gauge/track combination. This is very detailed and I will describe it as simply as I possibly can. Feel free to post questions in the Facebook group.
+
+Each of these combinations of variables can be used. 
 ```
 {Car}-{Gauge}-{Track}-{Attribute} = {value}
 {Car}-{Gauge}-{Track}-{Gear}-{Attribute} = {value}
@@ -8,8 +10,10 @@ In the "settings.txt" file, the following variables can be added to override/add
 {Car}-{Gauge}-{Track}-States-{StateName}-{Attribute} = {value}
 {Car}-{Gauge}-{Track}-{Gear}-States-{StateName}-{Attribute} = {value}
 {Car}-{Gauge}-{Track}-{Gear}-{PowerLevel}-States-{StateName}-{Attribute} = {value}
+
+NOTE: {Gear} and {PowerLevel} only apply to the Tachometer gauge at the moment.
 ```
-In the default settings file, I have given these examples.
+In the default settings file, I have given these examples. You can also get the current values to be written to the server log by setting the logging "Level" to "FINE" in the settings.
 
 ```
 stockcars2_camaro2019-WaterTemp-default-States-WARNING-Start = 240.0
@@ -32,7 +36,9 @@ This is the name of the gauge you want to override. The names of the supported g
 This is the name of the track that this setting refers to. This has 2 levels. First, the value of "default" applies to all tracks. Otherwise, you can specify the track that this setting applies to. I have not done a good job of keeping up with track specific changes. A list of the supported track names can be found here https://github.com/SIMRacingApps/SIMRacingAppsServer/tree/master/src/com/SIMRacingApps/Tracks. Look for the .json files and use the name without that extension. Note that some tracks have multiple configurations. When so, all layouts must be overridden for it to apply to all configurations.
 
 # Gear-PowerLevel:
-This is a complicated one. It refers to the state of the engine. Meaning, the combination of the gear you are in along with the power output level. For an example of how these are used to define different shift points, see the Williams FW31 here https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing/blob/master/src/com/SIMRacingApps/SIMPlugins/iRacing/Cars/williamsfw31.json. It uses these patterns.
+These variables refer to the state of the engine. Meaning, the combination of the gear you are in along with the power output level. For an example of how these are used to define different shift points, see the Williams FW31 here https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing/blob/master/src/com/SIMRacingApps/SIMPlugins/iRacing/Cars/williamsfw31.json. It uses these patterns.
+
+NOTE: Currently only the Tachometer uses these.
 ```
 -{Gear}
 -{Gear}-{PowerLevel}
