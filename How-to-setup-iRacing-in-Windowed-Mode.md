@@ -2,11 +2,11 @@ iRacing can be configured to run in Windowed Mode and still be full screen. This
 
 All of the following is also documented by iRacing if you go to https://support.iracing.com/support/solutions/articles/31000157885-run-in-windowed-mode-across-multiple-screens.
 
-To do this, in your Documents\iRacing\rendererDX11.ini and Documents\iRacing\app.ini files, set the following variables. Please keep a backup copy of this file before you change it for reference. This example is for 1 monitor.
+To do this, in your Documents\iRacing\rendererDX11Monitor.ini and Documents\iRacing\app.ini files, set the following variables. Please keep a backup copy of this file before you change it for reference. This example is for 1 monitor.
 
 _**Note: Only edit this file when iRacing is not running. Otherwise, when it exits, it will overwrite your changes to what they were when it first launched.**_
 
-# Documents\iRacing\rendererDX11.ini (or rendererDX11Monitor) 
+# Documents\iRacing\rendererDX11Monitor.ini
 ```
 [Display]
 fullScreen=0                   ;0=windowed mode, 1=full screen mode (other variables are not used in full screen mode)
