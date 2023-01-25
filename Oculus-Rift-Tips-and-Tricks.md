@@ -13,6 +13,8 @@ For more details on managing sound device see https://github.com/SIMRacingApps/S
 
 # Overlay SIMRacingApps.
 
+Here's a thread that looks promising. I cannot verify myself. https://forums.iracing.com/discussion/35655/openkneeboard
+
 Once you start Oculus 2.0 and the "dash" start SRA Server and your preferred app. 
 
 In the experimental panel in the settings, there is an option to activate and then, press A + grip to grap individual window. Place your app in your preferred position and pin it. 
