@@ -1,6 +1,6 @@
 iRacing can be configured to run in Windowed Mode and still be full screen. This will allow Electron to put the widgets on top of the SIM's screen anywhere you want them and they will stay on top.
 
-All of the following is also documented by iRacing if you go to https://support.iracing.com/support/solutions/articles/31000157885-run-in-windowed-mode-across-multiple-screens.
+All of the following is also documented by iRacing if you go to https://iracing.com/triples
 
 To do this, in your Documents\iRacing\rendererDX11Monitor.ini and Documents\iRacing\app.ini files, set the following variables. Please keep a backup copy of this file before you change it for reference. This example is for 1 monitor.
 
