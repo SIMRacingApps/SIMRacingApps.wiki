@@ -30,6 +30,7 @@ To obtain a token:
 LIFX-flags-brightness = 1.0
 LIFX-flags-yellow-blink-seconds = 30
 LIFX-flags-testmode = N
+LIFX-always-green = Y
 
 # Documentation for these URLs can be found at https://api.developer.lifx.com/docs
 # {BRIGHTNESS} is replace in the code by the value of "LIFX-flags-brightness" in your settings
