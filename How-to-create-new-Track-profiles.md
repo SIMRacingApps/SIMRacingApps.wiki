@@ -37,3 +37,16 @@ When a new track or new track configuration comes out, SRA needs a profile to be
   1. Drive the car to the blue cone and stop, the click on this link to get the percentage.
      1. http://localhost/SIMRacingApps/Data/Car/ME/Lap/COMPLETEDPERCENT?output=value
 # Update the Images section in the [trackname]_[layout].json file.
+  1. Open the Track Map widget using the following link and capture a screen shot of the interior of the window.
+     1. http://localhost/SIMRacingApps/apps/WidgetLoader?widget=TrackMap&MAPLAYER=OSM&SHOWMAP=Y&SHOWFLAGS=N&SHOWWINDGAUGE=N&SHOWWEATHER=N&SHOWTITLE=N&SHOWINFO=N&TEXTTYPE=percentage&INTERVAL=160&SHOWPATH=N
+     1. Save the image as a PNG file using this pattern, "[trackname]-MAP.png". The size of the image should be 800x480, but the widget may resize it for you. Give it a try. If not, resize the image using the image editing software of your choice.
+     1. Update the Images section of the profile with this name.
+# Testing
+  1. Once all of the files have been created, start SRA.
+  1. Launch the "Track Map - Static Image - With Sectors" widget and test drive each of the layouts.
+  1. If you need to tweak any of the files, you will have to restart SRA to get it to load the changes. This can be quite time consuming, but it's the only way.
+# Sharing
+  1. To share the track(s) with others, simply ZIP up the "com" folder under "Documents\\SIMRacingApps" and rename it using the track name that's in it.
+  1. Change the extension of the file from .zip to .sra
+  1. Share with others by uploading the .sra file to the FaceBook group SIMRacingApps into the files section.
+  1. It might be best to isolate the files for each track and create separate files to upload.
