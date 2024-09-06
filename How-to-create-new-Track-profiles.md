@@ -47,4 +47,4 @@ When a new track or new track configuration comes out, SRA needs a profile to be
   1. To share the track(s) with others, simply ZIP up the "com" folder under "Documents\\SIMRacingApps" and rename it using the track name that's in it.
   1. Change the extension of the file from .zip to .sra
   1. Share with others by uploading the .sra file to the FaceBook group SIMRacingApps into the files section.
-  1. It might be best to isolate the files for each track and create separate files to upload.
+  1. It might be best to isolate the files for each track and create separate files to upload. Just make sure the first folder in the ZIP file is "com".
