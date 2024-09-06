@@ -23,8 +23,13 @@ When a new track or new track configuration comes out, SRA needs a profile to be
         1. Repeat these steps for the "[trackname]_[layout]-ONPITROAD.gpx" file, but this time have the route follow pit lane.
      1. Update the "GPX" section of the file with the names of these files.
 # Update the Latitude and Longitude in the [trackname]_[layout].json file.
+  1. The Lat/Lon values that iRacing provides is the location at the "Start/Finish" line. SRA requires them to be the center of the track, or what would be the center of the Track Map widget. 
+     1. To get these coordinates, right click near the center in the gpxeditor and select copy coordinates.
+     2. Paste these coordinates in the Latitude first, then the Longitude second.
 # Update the Resolution in the [trackname]_[layout].json file.
+  1. To determine the Resolution it takes a bit of trial and error. It's the number of meters per pixel when drawn in the Track Map Widget's 800x480 window. Smaller tracks will be around 1 to larger tracks around 4.
 # Update the North in the [trackname]_[layout].json file.
+  1. This is used to tell the Track Map widget what degrees is "UP" when it draws the map. 270 represents true north based on how the gpxeditor displays it. You can use this value to rotate the track so the "Start/Finish" is at the bottom of the widget, or whatever you would like it to be. The only requirement is the value cannot be zero(0.0), but with decimals you can get very close to it.
 # Update the FinishLine in the [trackname]_[layout].json file.
 # Update the MergePoint in the [trackname]_[layout].json file.
 # Update the Images section in the [trackname]_[layout].json file.
