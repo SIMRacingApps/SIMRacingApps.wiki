@@ -21,6 +21,7 @@ When a new track or new track configuration comes out, SRA needs a profile to be
         1. Start at the "Start/Finish" line and draw the route in the direction the cars will travel with this [layout]. You should end up at the same point you started. Create as many points as needed to smooth out curves and bends in the track.
         1. Save the route with the same filename you opened.
         1. Repeat these steps for the "[trackname]_[layout]-ONPITROAD.gpx" file, but this time have the route follow pit lane.
+     1. Update the "GPX" section of the file with the names of these files.
 # Update the Latitude and Longitude in the [trackname]_[layout].json file.
 # Update the Resolution in the [trackname]_[layout].json file.
 # Update the North in the [trackname]_[layout].json file.
