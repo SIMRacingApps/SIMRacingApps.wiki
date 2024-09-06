@@ -1,0 +1,29 @@
+*** Work in Progress ***
+
+When a new track or new track configuration comes out, SRA needs a profile to be created that tells it how to draw the track. iRacing doesn't provide this information automatically. It comprises of the following steps that I will describe in detail.
+
+# Create a folder to put the files in. Each file will be outlined in these steps.
+  1. Create the folder "Documents\SIMRacingApps\com\SIMRacingApps\Tracks"
+# Create a new profile using this pattern, "[trackname]_[layout].json"
+  1. Copy/Paste the contents from https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Tracks/default.json into Notepad.
+  2. Determine how iRacing names the track by looking in the "\\Program Files (x86)\\iRacing\\tracks" folder. The [trackname] should be replaced with the name of the track as found in this folder.
+  3. Determine how iRacing names the layout by looking in the "\\Program Files (x86)\\iRacing\\tracks\\[trackname]" folder. The [layout] should be replaced with the name of the layout(s).
+  4. For each of the tracks and each of the layouts, do a "Save As" in Notepad Notepad using the pattern given. **Important, change the "Save as type" to "All Files (*.*)" or Notepad will add a .txt on the end of your filename. The file extension should be json. **
+# Update the GPX section in the [trackname]_[layout].json file.
+  1. Create GPX files describing the layout of the track. You will create 2 files, one for the normal track and one for pit road.
+     1. Copy/Paste the contents from https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Tracks/default-ONTRACK.gpx into a new Notepad file. 
+     1. Start SRA and iRacing and load a test session the [trackname] and [layout] you are working on.
+     1. In the SRA log, found in "Documents\\SIMRacingApps\\logs", search for "Latitude" and update the following section with those values.
+        1. <wpt lat="?" lon="?">
+     1. Now "Save As" the file in the tracks folder using this pattern, "[trackname]_[layout]-ONTRACK.gpx".
+     1. Navigate to http://www.gpxeditor.co.uk and load the gpx file. You will get a warning that certain features will be only available in the paid version, but the paid version is not required to complete the task.
+        1. Right click and create a new "Route".
+        1. Start at the "Start/Finish" line and draw the route in the direction the cars will travel with this [layout]. You should end up at the same point you started. Create as many points as needed to smooth out curves and bends in the track.
+        1. Save the route with the same filename you opened.
+        1. Repeat these steps for the "[trackname]_[layout]-ONPITROAD.gpx" file, but this time have the route follow pit lane.
+# Update the Latitude and Longitude in the [trackname]_[layout].json file.
+# Update the Resolution in the [trackname]_[layout].json file.
+# Update the North in the [trackname]_[layout].json file.
+# Update the FinishLine in the [trackname]_[layout].json file.
+# Update the MergePoint in the [trackname]_[layout].json file.
+# Update the Images section in the [trackname]_[layout].json file.
