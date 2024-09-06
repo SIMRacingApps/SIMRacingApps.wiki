@@ -1,6 +1,4 @@
-*** Work in Progress ***
-
-When a new track or new track configuration comes out, SRA needs a profile to be created that tells it how to draw the track. iRacing doesn't provide this information automatically. It comprises of the following steps that I will describe in detail.
+When a new track or new track configuration comes out, SRA needs a profile to be created that tells it how to draw the track. iRacing doesn't provide this information automatically. It comprises of the following steps that I will describe in detail. You can refer to https://github.com/SIMRacingApps/SIMRacingAppsServer/tree/master/src/com/SIMRacingApps/Tracks for lots of examples.
 
 # Create a folder to put the files in. Each file will be outlined in these steps.
   1. Create the folder "Documents\SIMRacingApps\com\SIMRacingApps\Tracks"
