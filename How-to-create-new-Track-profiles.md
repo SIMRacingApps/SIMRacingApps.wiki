@@ -31,5 +31,9 @@ When a new track or new track configuration comes out, SRA needs a profile to be
 # Update the North in the [trackname]_[layout].json file.
   1. This is used to tell the Track Map widget what degrees is "UP" when it draws the map. 270 represents true north based on how the gpxeditor displays it. You can use this value to rotate the track so the "Start/Finish" is at the bottom of the widget, or whatever you would like it to be. The only requirement is the value cannot be zero(0.0), but with decimals you can get very close to it.
 # Update the FinishLine in the [trackname]_[layout].json file.
+  1. After you have completed determining the "North" value, you can also use the "FinishLine" value to rotate the Start/Finish line, so that it crosses the track perpendicular.
 # Update the MergePoint in the [trackname]_[layout].json file.
+  1. The MergePoint is the percentage of distance from the Start/Finish to the blue cone or merge point of most tracks.
+  1. Drive the car to the blue cone and stop, the click on this link to get the percentage.
+     1. http://localhost/SIMRacingApps/Data/Car/ME/Lap/COMPLETEDPERCENT?output=value
 # Update the Images section in the [trackname]_[layout].json file.
