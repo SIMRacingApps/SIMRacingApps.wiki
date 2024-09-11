@@ -19,7 +19,7 @@ When a new track or new track configuration comes out, SRA needs a profile to be
      1. Click on these links and update the following section with those values.
         1. http://localhost/SIMRacingApps/Data/iRacing/WeekendInfo/TrackLatitude?output=value
         1. http://localhost/SIMRacingApps/Data/iRacing/WeekendInfo/TrackLongitude?output=value
-        1. <wpt lat="?" lon="?">
+        1. \<wpt lat="?" lon="?"\>
      1. Now "Save As" the file in the tracks folder using this pattern, "[trackname]\_[layout]-ONTRACK.gpx".
      1. Navigate to http://www.gpxeditor.co.uk and load the gpx file. You will get a warning that certain features will be only available in the paid version, but the paid version is not required to complete the task. Close the warning window and continue as follows.
         1. Right click and "Draw new Route".
