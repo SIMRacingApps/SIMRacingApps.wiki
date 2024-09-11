@@ -21,11 +21,11 @@ When a new track or new track configuration comes out, SRA needs a profile to be
         1. http://localhost/SIMRacingApps/Data/iRacing/WeekendInfo/TrackLongitude?output=value
         1. <wpt lat="?" lon="?">
      1. Now "Save As" the file in the tracks folder using this pattern, "[trackname]\_[layout]-ONTRACK.gpx".
-     1. Navigate to http://www.gpxeditor.co.uk and load the gpx file. You will get a warning that certain features will be only available in the paid version, but the paid version is not required to complete the task.
-        1. Right click and create a new "Route".
-        1. Start at the "Start/Finish" line and draw the route in the direction the cars will travel with this [layout]. You should end up at the same point you started. Create as many points as needed to smooth out curves and bends in the track.
-        1. Save the route with the same filename you opened.
-        1. Repeat these steps for the "[trackname]\_[layout]-ONPITROAD.gpx" file, but this time have the route follow pit lane.
+     1. Navigate to http://www.gpxeditor.co.uk and load the gpx file. You will get a warning that certain features will be only available in the paid version, but the paid version is not required to complete the task. Close the warning window and continue as follows.
+        1. Right click and "Draw new Route".
+        1. Click on the "Start/Finish" line to create the starting point of the route. Continue clicking in the direction the cars will travel with this [layout]. You should end up at the same point you started. Create as many points as needed to smooth out curves and bends in the track. You should use the "OSM" view to be sure SRA draws the route on top of it, because SRA uses OSM to render the map. "Satellite" view is nice to find the Start/Finish or other real objects to get your bearings.
+        1. When you're done, save the route with the same filename you opened.
+        1. Repeat these steps for the "[trackname]\_[layout]-ONPITROAD.gpx" file, but this time have the route follow pit lane. It may be easier to copy the ONTRACK file as a starting point and just edit the route.
      1. Update the "GPX" section of the file with the names of these files.
 # Update the Latitude and Longitude in the [trackname]_[layout].json file.
   1. The Lat/Lon values that iRacing provides is the location at the "Start/Finish" line. SRA requires them to be the center of the track, or what would be the center of the Track Map widget. 
