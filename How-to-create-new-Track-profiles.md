@@ -16,7 +16,9 @@ When a new track or new track configuration comes out, SRA needs a profile to be
   1. Create GPX files describing the layout of the track. You will create 2 files, one for the normal track and one for pit road.
      1. Copy/Paste the contents from https://github.com/SIMRacingApps/SIMRacingAppsServer/blob/master/src/com/SIMRacingApps/Tracks/default-ONTRACK.gpx into a new Notepad file. 
      1. Start SRA and iRacing and load a test session the [trackname] and [layout] you are working on.
-     1. In the SRA log, found in "Documents\\SIMRacingApps\\logs", search for "Latitude" and update the following section with those values.
+     1. Click on these links and update the following section with those values.
+        1. http://localhost/SIMRacingApps/Data/iRacing/WeekendInfo/TrackLatitude?output=value
+        1. http://localhost/SIMRacingApps/Data/iRacing/WeekendInfo/TrackLongitude?output=value
         1. <wpt lat="?" lon="?">
      1. Now "Save As" the file in the tracks folder using this pattern, "[trackname]\_[layout]-ONTRACK.gpx".
      1. Navigate to http://www.gpxeditor.co.uk and load the gpx file. You will get a warning that certain features will be only available in the paid version, but the paid version is not required to complete the task.
