@@ -1,5 +1,10 @@
 When a new track or new track configuration comes out, SRA needs a profile to be created that tells it how to draw the track. iRacing doesn't provide this information automatically. It comprises of the following steps that I will describe in detail. You can refer to https://github.com/SIMRacingApps/SIMRacingAppsServer/tree/master/src/com/SIMRacingApps/Tracks for lots of examples.
 
+# Updated Track name
+  1. Sometimes iRacing updates the track and gives it a new name. Usually with the year in the name. When that happens, you can map each of the old configurations to the new name by updating the "Documents\\SIMRacingApps\\settings.ini" using the following format.
+     1. NewTrackName_ConfigName = OldTrackName_ConfigName
+        1. For Exampple: daytona_2011_oval = daytona_oval
+     1. If changes need to be made, then copy the old name to the new name and update it using the following directions
 # Create a folder to put the files in. Each file will be outlined in these steps.
   1. Create the folder "Documents\SIMRacingApps\com\SIMRacingApps\Tracks"
 # Create a new profile using this pattern, "[trackname]_[layout].json"
