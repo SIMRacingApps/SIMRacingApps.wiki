@@ -37,6 +37,7 @@ When a new track or new track configuration comes out, SRA needs a profile to be
   1. This is used to tell the Track Map widget what degrees is "UP" when it draws the map. 270 represents true north based on how the gpxeditor displays it. You can use this value to rotate the track so the "Start/Finish" is at the bottom of the widget, or whatever you would like it to be. The only requirement is the value cannot be zero(0.0), but with decimals you can get very close to it.
 # Update the FinishLine in the [trackname]\_[layout].json file.
   1. After you have completed determining the "North" value, you can also use the "FinishLine" value to rotate the Start/Finish line, so that it crosses the track perpendicular.
+  1. Install the Protractor Chrome Extension, then load this widget, http://localhost/SIMRacingApps/apps/WidgetLoader?widget=TrackMap&MAPLAYER=OSM&SHOWMAP=Y&SHOWFLAGS=N&SHOWWINDGAUGE=N&SHOWWEATHER=N&SHOWTITLE=N&SHOWINFO=N&TEXTTYPE=percentage&INTERVAL=160&SHOWPATH=N. The protractor's north is 90, but SRA is 270. Use it to get the distance in degree's from 90, then add/subtract that from 270 to put in this setting.
 # Update the MergePoint in the [trackname]_[layout].json file.
   1. The MergePoint is the percentage of distance from the Start/Finish to the blue cone or merge point of most tracks.
   1. Drive the car to the blue cone and stop, the click on this link to get the percentage.
