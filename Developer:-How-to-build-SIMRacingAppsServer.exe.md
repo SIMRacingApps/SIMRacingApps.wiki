@@ -8,7 +8,7 @@ The client side Apps and Widgets were designed to be called from a standard HTML
 ## Java
 ### Embedded WebServer and Servlet Containers using the Jetty 9 implementation (https://jetty.org)
 ### Optional, Windows API Using JNI (Java Native Interface)
-## Git and GitHub
+# Git and GitHub
 ## Clone or not to Clone
 ## Repositories
 ### SIMRacingApps
