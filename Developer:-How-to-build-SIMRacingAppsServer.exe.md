@@ -4,7 +4,7 @@ If you are thinking about working on the SIMRacingApps project, there are 2 dist
 
 The server API was loosely based on my understanding of the REST API standard (https://restfulapi.net) as much as possible. I say loosely because you will see I implemented it all with the "GET" protocol. This allowed me to be able to create new API functions in Java and map them to the Servlet interface dynamically just by using a naming convention of starting the methods with (get and set).
 
-The client side Apps and Widgets were designed to be called from a standard HTML5 compliant browser. I chose to use Electron (https://www.electronjs.org) as the client for Windows due to the ability to control the size and positioning of the apps (which you cannot do in a browser).
+The client side Apps and Widgets were designed to be called from a standard HTML5 compliant browser. I chose to use Electron (https://www.electronjs.org) as the client for Windows due to the ability to control the size and positioning of the apps (which you cannot do in a browser). A key feature of Electron is the ability to set the window to stay on top of other windows. This was critical to be able to overlay them on the simulator's window.
 ## Java
 ### Embedded WebServer and Servlet Containers using the Jetty 9 implementation (https://jetty.org)
 ### Optional, Windows API Using JNI (Java Native Interface)
