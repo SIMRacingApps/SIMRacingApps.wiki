@@ -2,7 +2,7 @@
 # Skill Sets
 If you are thinking about working on the SIMRacingApps project, there are 2 distinct skill sets needed. For working on the server, it's 100% written in Java 8. For working on Apps and Widgets, they are written in HTML/CSS/JavaScript using then Angular 1.5 JavaScript library. 
 
-The server API was loosely based on my understanding of the REST API standard (https://restfulapi.net) as much as possible. I say loosely because you will see I implemented it all with the "GET" protocol. This allowed me to be able to create new API functions in Java and map them to the Servlet interface dynamically just my the naming convention of the methods starting with (get and set).
+The server API was loosely based on my understanding of the REST API standard (https://restfulapi.net) as much as possible. I say loosely because you will see I implemented it all with the "GET" protocol. This allowed me to be able to create new API functions in Java and map them to the Servlet interface dynamically just by using a naming convention of starting the methods with (get and set).
 
 The client side Apps and Widgets were designed to be called from a standard HTML5 compliant browser. I choose to use Electron (https://www.electronjs.org) as the client for Windows due to the ability to control the size and positioning of the apps (which you cannot do in a browser).
 ## Java
