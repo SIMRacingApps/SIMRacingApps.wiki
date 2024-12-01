@@ -3,8 +3,10 @@
 If you are thinking about working on the SIMRacingApps project, there are 2 distinct skill sets needed. For working on the server, it's 100% written in Java 8. For working on Apps and Widgets, they are written in HTML/CSS/JavaScript using then Angular 1.5 JavaScript library. 
 
 The server API was loosely based on my understanding of the REST API standard (https://restfulapi.net) as much as possible. I say loosely because you will see I implemented it all with the "GET" protocol. This allowed me to be able to create new API functions in Java and map them to the Servlet interface dynamically just by using a naming convention of starting the methods with (get and set).
-
+## HTML5/JavaScript/CSS using AngularJS library
 The client side Apps and Widgets were designed to be called from a standard HTML5 compliant browser. I chose to use Electron (https://www.electronjs.org) as the client for Windows due to the ability to control the size and positioning of the apps (which you cannot do in a browser). A key feature of Electron is the ability to set the window to stay on top of other windows. This was critical to be able to overlay them on the simulator's window.
+
+JavaScript is heavily used with the aid of the Angular 1.x JavaScript library. Each widget is configured as an extension to the HTML document as an element to allow multiple widgets to be added on the same app.
 ## Java
 Although you can use any standard Java implementation, I have chosen to use Corretto from Amazon (https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html). Download and install The JDK for version 8.
 ### Embedded WebServer and Servlet Containers using the Jetty 9 implementation (https://jetty.org)
