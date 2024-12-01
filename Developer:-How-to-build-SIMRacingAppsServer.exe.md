@@ -9,11 +9,6 @@ The client side Apps and Widgets were designed to be called from a standard HTML
 Although you can use any standard Java implementation, I have chosen to use Corretto from Amazon (https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html). Download and install The JDK for version 8.
 ## Eclipse
 Although you can you use your favorite IDE, I have chosen Eclipse (https://www.eclipse.org/downloads). The setup should be similar with other IDEs. Eclipse is delivered as a ZIP file. You will need to extract the folder called "eclipse" to the location of your choice. After extracting, navigate to the "eclipse" folder and right click on the "eclipse.exe" and create a short-cut. You will use this to launch Eclipse.
-
-In the repositories are key Eclipse configuration files that you will need to look at to use with other IDEs, .project and .classpath.
-### Eclipse Preferences
-1. When launching Eclipse the first time, it will ask for the workspace folder. This can be anything you want. All the settings that follow will be saved in that workspace.
-1. Navigate to Window->Preferences->Java->Installed JREs. Here you will need to click "Add" and for the JRE Home navigate to where Corretto is installed (i.e. C:\Program Files\Amazon Corretto\jdk1.8.0_432) and select it. It will auto populate the JRE System Libraries. Change the JRE Name to "jdk1.8" as you can just come back here whenever you update the JDK and just change the home and the all the other settings will reference it by this name. After adding click the check box to make it the default.
 ### Embedded WebServer and Servlet Containers using the Jetty 9 implementation (https://jetty.org)
 ### Optional, Windows API Using JNI (Java Native Interface)
 # Git and GitHub
@@ -26,6 +21,10 @@ In the repositories are key Eclipse configuration files that you will need to lo
 ### SIMRacingAppsElectron
 ### SIMRacingAppsWebContent
 # Eclipse
-## Setup
+## Eclipse Setup
+### Eclipse Preferences
+1. In the repositories are key Eclipse configuration files that you will need to look at to use with other IDEs, .project and .classpath.
+1. When launching Eclipse the first time, it will ask for the workspace folder. This can be anything you want. All the settings that follow will be saved in that workspace.
+1. Navigate to Window->Preferences->Java->Installed JREs. Here you will need to click "Add" and for the JRE Home navigate to where Corretto is installed (i.e. C:\Program Files\Amazon Corretto\jdk1.8.0_432) and select it. It will auto populate the JRE System Libraries. Change the JRE Name to "jdk1.8" as you can just come back here whenever you update the JDK and just change the home and the all the other settings will reference it by this name. After adding click the check box to make it the default.
 ## Eclipse Debugging
 ## Build Processes
