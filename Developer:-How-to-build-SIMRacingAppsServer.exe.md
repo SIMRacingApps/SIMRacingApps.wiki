@@ -7,6 +7,10 @@ The server API was loosely based on my understanding of the REST API standard (h
 The client side Apps and Widgets were designed to be called from a standard HTML5 compliant browser. I chose to use Electron (https://www.electronjs.org) as the client for Windows due to the ability to control the size and positioning of the apps (which you cannot do in a browser). A key feature of Electron is the ability to set the window to stay on top of other windows. This was critical to be able to overlay them on the simulator's window.
 ## Java
 Although you can use any standard Java implementation, I have chosen to use Corretto from Amazon (https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html). Download and install The JDK for version 8.
+## Eclipse
+Although you can you use your favorite IDE, I have chosen Eclipse (https://www.eclipse.org/downloads). The setup should be similar with other IDEs. Eclipse is delivered as a ZIP file. You will need to extract the folder called "eclipse" to the location of your choice. After extracting, navigate to the "eclipse" folder and right click on the "eclipse.exe" and create a short-cut. You will use this to launch Eclipse.
+
+In the repositories are key Eclipse configuration files that you will need to look at to use with other IDEs, .project and .classpath.
 ### Embedded WebServer and Servlet Containers using the Jetty 9 implementation (https://jetty.org)
 ### Optional, Windows API Using JNI (Java Native Interface)
 # Git and GitHub
