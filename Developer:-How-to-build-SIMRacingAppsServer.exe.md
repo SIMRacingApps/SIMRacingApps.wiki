@@ -44,4 +44,8 @@ Although you can you use your favorite IDE, I have chosen Eclipse (https://www.e
 1. Debugging is a very advanced subject, and I cannot even begin to teach it here. There's plenty of resources on the web.
 
 This process should be used while working on your changes. The next section will go into how to create the SRA Server executable using Launch4j.
+### Electron
+To enable Electron to be launched when running or debugging from Eclipse, go to the Run Configuration->Arguments tab add the following line.
+
+`-electron-apps "${workspace_loc:/SIMRacingAppsElectron}"`
 ## Build Processes
