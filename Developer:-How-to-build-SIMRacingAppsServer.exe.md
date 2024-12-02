@@ -40,4 +40,8 @@ Although you can you use your favorite IDE, I have chosen Eclipse (https://www.e
 1. Under the "Main" tab, select SIMRacingAppsServer as the project and com.SIMRacingApps.Server as the Main class.
 1. Under the "Classpath" tab, select the User Entries. Over on the left click "Add Projects" and select SIMRacingAppsSIMPluginiRacing.
 1. Now you can click "Run" and a Console window will open showing the output of the server process. At the end of the messages you will see an error that Electron cannot be found, but that's ok we haven't configured that yet. Instead click this http://localhost and the SRA menu should load.
+1. To debug, Navigate to Run->Debug Configurations, select the same Java Application you just created and click "Debug". 
+1. Debugging is a very advanced subject, and I cannot even begin to teach it here. There's plenty of resources on the web.
+
+This process should be used while working on your changes. The next section will go into how to create the SRA Server executable using Launch4j.
 ## Build Processes
