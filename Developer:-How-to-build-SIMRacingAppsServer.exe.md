@@ -34,5 +34,10 @@ Although you can you use your favorite IDE, I have chosen Eclipse (https://www.e
 1. Change to the Java Perspective following the same path as before. I like to open the "Project Explorer" view.
 1. Right click on "SIMRacingApps/launch4j" project and select "Java Build Path" and the "Libraries" tab. Select the JRE System Library, then click "Edit" and select the Workspace JRE option we configured (jdk1.8). Not sure why this isn't the default. I may change it at some point. 
 1. Right click on "SIMRacingAppsServer" project and select "Java Build Path". Open the "Libraries" tab where you will select the "Jetty Distribution...". Then click the "Edit" button on the right. In the next dialog box, click "User Libraries". In the next dialog click "Import". Navigate to the Jetty Distribution folder in the SIMRacingAppsServer folder on your hard drive and select the "jetty.userlibraries" file. This should list all the .jar files from the library. This should force the project to rebuild and get rid of most errors.
-## Eclipse Debugging
+## Eclipse Running and Debugging
+1. Navigate to Run->Run Configurations.
+1. Double click Java Application and give it a name.
+1. Under the "Main" tab, select SIMRacingAppsServer as the project and com.SIMRacingApps.Server as the Main class.
+1. Under the "Classpath" tab, select the User Entries. Over on the left click "Add Projects" and select SIMRacingAppsSIMPluginiRacing.
+1. Now you can click "Run" and a Console window will open showing the output of the server process. At the end of the messages you will see an error that Electron cannot be found, but that's ok we haven't configured that yet. Instead click this http://localhost and the SRA menu should load.
 ## Build Processes
