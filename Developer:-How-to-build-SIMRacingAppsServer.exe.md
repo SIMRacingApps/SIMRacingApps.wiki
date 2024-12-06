@@ -23,6 +23,8 @@ Cloning is the process of making a copy of a repository. If you do this on the G
 ### SIMRacingAppsWebContent
 # Eclipse
 Although you can you use your favorite IDE, I have chosen Eclipse (https://www.eclipse.org/downloads). The setup should be similar with other IDEs. Eclipse is delivered as a ZIP file. You will need to extract the folder called "eclipse" to the location of your choice. After extracting, navigate to the "eclipse" folder and right click on the "eclipse.exe" and create a short-cut. You will use this to launch Eclipse.
+
+First thing to do is to navigate to Help->Check for Updates and install all the updates.
 ## Eclipse Setup
 ### Eclipse Preferences
 1. In the repositories are key Eclipse configuration files that you will need to look at to use with other IDEs, .project and .classpath.
