@@ -49,3 +49,17 @@ To enable Electron to be launched when running or debugging from Eclipse, go to 
 
 `-electron-apps "${workspace_loc:/SIMRacingAppsElectron}"`
 ## Build Processes
+There are several steps to building the executable and certain 3rd party tools are used. The following steps will guide you on how to obtain and install these tools, if you don't already have them.
+### Ant Setup
+I use Ant build files to automate the process of building the server executable. This involves making the jar files, creating the java doc files, and signing the executable. Ant should have been already installed with your Eclipse installation. Follow these steps to setup Ant in Eclipse.
+1. Open the Ant view by navigating to Window->View->Ant.
+1. Click the icon on the Ant tab that says "Add Buildfiles".
+1. Add the SIMRacingAppsSIMPluginiRacing/build.xml file.
+1. Also add the SIMRacingApps/build.xml file.
+### Creating the Certificate file
+### Build Plugin(s)
+Each SIMRacingAppsPlugin will have it's own build.xml file. Before running the build you can edit the build.xml and update the version properties to the desired values. Please do not remove my name from the copyrights, but you can add your name. I give you the right to use this software, not own it. There are several targets in the build file, sra, version, and build are the main ones.
+1. sra = builds an SRA file of the plugin that can be posted for downloading and installing on SRA instances in the field. Plugins do not have to be built into the executable, but they can.
+1. version = generates the version file for the plugin by writing the properties to a version.properties file.
+1. build = compiles all the java files to prepare them for distribution.
+### Build Server
