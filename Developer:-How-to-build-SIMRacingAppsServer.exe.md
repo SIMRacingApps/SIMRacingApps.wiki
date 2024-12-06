@@ -60,6 +60,6 @@ I use Ant build files to automate the process of building the server executable.
 ### Build Plugin(s)
 Each SIMRacingAppsPlugin will have it's own build.xml file. Before running the build you can edit the build.xml and update the version properties to the desired values. Please do not remove my name from the copyrights, but you can add your name. I give you the right to use this software, not own it. There are several targets in the build file, sra, version, and build are the main ones.
 1. sra = builds an SRA file of the plugin that can be posted for downloading and installing on SRA instances in the field. Plugins do not have to be built into the executable, but they can.
-1. version = generates the version file for the plugin by writing the properties to a version.properties file.
+1. version = generates the version file for the plugin by writing the properties to a version.properties file. If the version hasn't changed, it will change the date to the current date.
 1. build = compiles all the java files to prepare them for distribution.
 ### Build Server
