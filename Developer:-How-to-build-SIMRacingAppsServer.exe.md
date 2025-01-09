@@ -1,4 +1,5 @@
 ** Work in Process. I will remove this message when I've completed this page. **
+** So far this will get Eclipse up and working. Trying to get the Ant build files to work now. **
 # Skill Sets
 If you are thinking about working on the SIMRacingApps project, there are 2 distinct skill sets needed. For working on the server, it's 100% written in Java 8. For working on Apps and Widgets, they are written in HTML/CSS/JavaScript using then Angular 1.5 JavaScript library. 
 
