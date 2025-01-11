@@ -18,17 +18,17 @@ Although you can use any standard Java implementation, I have chosen to use Corr
 Cloning is the process of making a copy of a repository. If you do this on the GitHub website, it will make a copy of the repository under your name. You will need to do this if you intend on committing any of your changes to GitHub and sharing your repositories. If you do not intend on committing your changes, then you can issue the clone commands from Eclipse (see below) and it will simply copy them to your hard drive. You can still commit your changes; it will just be saved locally on your computer. It's up to you to backup these repositories yourself.
 ## Repositories
 ### SIMRacingApps
-https://github.com/SIMRacingApps/SIMRacingApps.git
+Git URI = https://github.com/SIMRacingApps/SIMRacingApps.git
 ### SIMRacingApps.github.io
-https://github.com/SIMRacingApps/SIMRacingApps.github.io.git
+Git URI = https://github.com/SIMRacingApps/SIMRacingApps.github.io.git
 ### SIMRacingAppsServer
-https://github.com/SIMRacingApps/SIMRacingAppsServer.git
+Git URI = https://github.com/SIMRacingApps/SIMRacingAppsServer.git
 ### SIMRacingAppsSIMPluginiRacing
-https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing.git
+Git URI = https://github.com/SIMRacingApps/SIMRacingAppsSIMPluginiRacing.git
 ### SIMRacingAppsElectron
-https://github.com/SIMRacingApps/SIMRacingAppsElectron.git
+Git URI = https://github.com/SIMRacingApps/SIMRacingAppsElectron.git
 ### SIMRacingAppsWebContent
-https://github.com/SIMRacingApps/SIMRacingAppsWebContent.git
+Git URI = https://github.com/SIMRacingApps/SIMRacingAppsWebContent.git
 # Eclipse
 Although you can you use your favorite IDE, I have chosen Eclipse (https://www.eclipse.org/downloads). The setup should be similar with other IDEs. Eclipse is delivered as a ZIP file. You will need to extract the folder called "eclipse" to the location of your choice. After extracting, navigate to the "eclipse" folder and right click on the "eclipse.exe" and create a short-cut. You will use this to launch Eclipse.
 
