@@ -45,7 +45,7 @@ First thing to do is to navigate to Help->Check for Updates and install all the 
 ## Eclipse Running and Debugging
 1. Navigate to Run->Run Configurations.
 1. Double click Java Application and give it a name.
-1. Under the "Main" tab, select SIMRacingAppsServer as the project and com.SIMRacingApps.Server as the Main class.
+1. Under the "Main" tab, select SIMRacingAppsServer as the project and com.SIMRacingApps.Server (Server - com.SIMRacingApps) as the Main class.
 1. Under the "Classpath" tab, select the User Entries. Over on the left click "Add Projects" and select SIMRacingAppsSIMPluginiRacing.
 1. Now you can click "Run" and a Console window will open showing the output of the server process. At the end of the messages you will see an error that Electron cannot be found, but that's ok we haven't configured that yet. Instead click this http://localhost and the SRA menu should load.
 1. To debug, Navigate to Run->Debug Configurations, select the same Java Application you just created and click "Debug". 
