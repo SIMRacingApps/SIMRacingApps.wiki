@@ -69,7 +69,7 @@ I use Ant build files to automate the process of building the server executable.
 ### Build exe
 At this point everything should be setup to build the exe file. In the "Ant View" under "SIMRacingApps-exe", double click on "exe". This will start the build process. If all works well, the last line in the console log will be the exe has been created and it will show you the path to where it is.
 
-There may be errors or warnings in the build log. For example, we haven't installed "node". Node is used to create the help files from the JavaScript files in the SIMRacingAppsWebContent Project. It is totally optional.
+There may be errors or warnings in the build log. For example, we haven't installed "node". Node is used to create the help files from the JavaScript files in the SIMRacingAppsWebContent Project. It is totally optional. You just want get any help when you click on the App or Widget descriptions in the menu.
 
 If you want to distribute the exe to others, it is recommended to "sign" it with a certificate. You don't have to, but Windows may complain when you try to run it that it is not safe. The following instructions document how to create your own self signed certificate. If you want to get it signed by a third party, you'll have to research how to do that. What I've found it's quite costly to the tune of $400 a year that you pay to a Certificate Authority. That's why I chose to distribute SRA using a self signed certificate. There are pros and cons, but the main reason is it prevents a virus from attaching itself to the exe file.
 ### Build Plugin(s)
@@ -79,3 +79,4 @@ Each SIMRacingAppsPlugin will have it's own build.xml file. Before running the b
 1. build = compiles all the java files to prepare them for distribution.
 ### Build Signed Server
 #### Creating the Certificate file
+### Installing Node (optional)
