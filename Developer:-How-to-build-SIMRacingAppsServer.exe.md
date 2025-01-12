@@ -70,10 +70,10 @@ At this point everything should be setup to build the exe file. In the "Ant View
 There may be errors or warnings in the build log. For example, we haven't installed "node". Node is used to create the help files from the JavaScript files in the SIMRacingAppsWebContent Project. It is totally optional.
 
 If you want to distribute the exe to others, it is recommended to "sign" it with a certificate. You don't have to, but Windows may complain when you try to run it that it is not safe. The following instructions document how to create your own self signed certificate. If you want to get it signed by a third party, you'll have to research how to do that. What I've found it's quite costly to the tune of $400 a year that you pay to a Certificate Authority. That's why I chose to distribute SRA using a self signed certificate. There are pros and cons, but the main reason is it prevents a virus from attaching itself to the exe file.
-### Creating the Certificate file
 ### Build Plugin(s)
 Each SIMRacingAppsPlugin will have it's own build.xml file. Before running the build you can edit the build.xml and update the version properties to the desired values. Please do not remove my name from the copyrights, but you can add your name. I give you the right to use this software, not own it. There are several targets in the build file, sra, version, and build are the main ones.
 1. sra = builds an SRA file of the plugin that can be posted for downloading and installing on SRA instances in the field. Plugins do not have to be built into the executable, but they can.
-1. version = generates the version file for the plugin by writing the properties to a version.properties file. If the version hasn't changed, it will change the date to the current date.
+1. version = generates the version file for the plugin by writing the properties to a version.properties file. If the version hasn't changed, it will change the date to the current date. I recommend running this "version" target anytime you have updated the plugin. The main build process will not automatically change the versions of the plugins.
 1. build = compiles all the java files to prepare them for distribution.
-### Build Server
+### Build Signed Server
+#### Creating the Certificate file
